@@ -1,0 +1,3 @@
+pair_id,relative_path_a,relative_path_b,study_class_a,study_class_b,hamming_distance,cross_label,decision,review_basis,label_status,review_note
+8d7c52e4cb4b,healthy/Normal_Skin_588-resized.jpg,lumpy/img1299(1).jpg,Healthy,LSD,0,True,same_photo,visual_comparison_of_contact_sheet,pending_label_review,"Matching head, ear, coat markings and striped shirt. The previews have different aspect ratios."
+00f60a9d0e76,healthy/Normal_Skin_588-resized.jpg,lumpy/LS-5_jpg.rf.877b960fd14b38a2fc7eba3d8273a1b4.jpg,Healthy,LSD,6,True,same_photo,visual_comparison_of_contact_sheet,pending_label_review,"Matching head, ear, coat markings and striped shirt. The previews differ in scale and brightness."
