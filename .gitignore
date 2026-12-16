@@ -1,16 +1,32 @@
-cat > .gitignore <<'EOF'
+cat >> .gitignore <<'EOF'
+
+# Python environment
 .venv/
+.venv-*/
+
+# Raw datasets
+/healthy/
+/lumpy/
+/data/raw/
+
+# Python cache
 __pycache__/
 .ipynb_checkpoints/
-healthy/
-lumpy/
-models/
-results/
-reports/
+*.pyc
+
+# Model checkpoints
 *.pt
 *.pth
 *.ckpt
+
+# Private files
 .env
-.DS_Store
-Thumbs.db
 EOF
+
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+healthy/
+lumpy/
