@@ -1,0 +1,109 @@
+﻿review_id,relative_path,study_class,candidate_flag,visual_decision,proposed_action,review_note,review_basis,review_status
+M001,lumpy/1_jpg.rf.91676f54ce11d2a2c0c622e069aa54fa.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Repeated fragmented photograph regions,ai_assisted_visual_review,reviewed
+M002,lumpy/4_jpg.rf.b310c8373cc6da412b946f969c291589.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple dark and discontinuous image panels,ai_assisted_visual_review,reviewed
+M003,lumpy/images-1-_jpg.rf.15b59d1716b314990397235870859429.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Misaligned rectangular body sections,ai_assisted_visual_review,reviewed
+M004,lumpy/images-2-_jpg.rf.53e94c4a33e8fa0a231cf8f5db87208a.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Repeated and cropped cattle regions,ai_assisted_visual_review,reviewed
+M005,lumpy/images-2-_jpg.rf.cfbbe1557046fb99ae88ad6a202a5d7f.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple cattle and body-part panels,ai_assisted_visual_review,reviewed
+M006,lumpy/images_jpg.rf.66348cc74a8ff748bf3d5f260eabb63f.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple discontinuous photograph regions,ai_assisted_visual_review,reviewed
+M007,lumpy/images_jpg.rf.87ba1ef0dfa6807aa5eaed7bce476693.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Repeated and misaligned cattle sections,ai_assisted_visual_review,reviewed
+M008,lumpy/images_jpg.rf.ad6bb3efe1450498debd67bc4d0f8011.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple fragments with rectangular overlays,ai_assisted_visual_review,reviewed
+M009,lumpy/IMG-20220830-WA0048_jpg.rf.9e35c1a2e7ac0fad19d1d9652bcc809f.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Four discontinuous image regions,ai_assisted_visual_review,reviewed
+M010,lumpy/IMG-20220830-WA0048_jpg.rf.d26d2a20ba3486956eae31282e88f1b9.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple cattle and background panels,ai_assisted_visual_review,reviewed
+M011,lumpy/IMG-20220830-WA0050_jpg.rf.98bd8b04608b13978b3b320ae288fcf0.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Composite of different body regions,ai_assisted_visual_review,reviewed
+M012,lumpy/IMG-20220830-WA0065_jpg.rf.0be2838d019b1f7515454ddcc078c42b.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Discontinuous and rotated image sections,ai_assisted_visual_review,reviewed
+M013,lumpy/IMG-20220830-WA0065_jpg.rf.dfccdd5784240ea747c569cdc237fdf0.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Repeated and discontinuous body regions,ai_assisted_visual_review,reviewed
+M014,lumpy/IMG-20220830-WA0074_jpg.rf.2cf2887914c36ac83349076ea42a1ac7.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple cattle photographs and background panels,ai_assisted_visual_review,reviewed
+M015,lumpy/IMG-20220830-WA0074_jpg.rf.fdb9c494b3ccc5e814dcccaa2f734521.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,"Different cattle heads, legs and body fragments",ai_assisted_visual_review,reviewed
+M016,lumpy/IMG-20220830-WA0084_jpg.rf.2f2a21a67f94c422efa8d6b143b15229.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Repeated cropped regions of resting cattle,ai_assisted_visual_review,reviewed
+M017,lumpy/IMG-20220830-WA0084_jpg.rf.682e573de1c304b3e6c48976cb682f54.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Repeated and misaligned cattle body sections,ai_assisted_visual_review,reviewed
+M018,lumpy/IMG-20220830-WA0087_jpg.rf.52646fb12281029966c676ca4308ceb2.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple photograph regions with different backgrounds,ai_assisted_visual_review,reviewed
+M019,lumpy/IMG-20220830-WA0105_jpg.rf.3196efd6cf353732a90108bf0cbe48d9.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Grayscale composite with rotated image panels,ai_assisted_visual_review,reviewed
+M020,lumpy/IMG-20220830-WA0105_jpg.rf.9af71f4b00cd867233cc22d4c1818c20.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple cattle and body-part panels,ai_assisted_visual_review,reviewed
+M021,lumpy/IMG-20220830-WA0105_jpg.rf.c622c82e5b38092da442d3d97a224289.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Discontinuous photographs and background regions,ai_assisted_visual_review,reviewed
+M022,lumpy/IMG-20220830-WA0107_jpg.rf.10c730d8ec59a17f8bcffe7cf2503583.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Composite of multiple cattle body regions,ai_assisted_visual_review,reviewed
+M023,lumpy/IMG-20220830-WA0107_jpg.rf.d944898bfc281d80a0a0f38fd8108b01.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Repeated and misaligned cattle photograph sections,ai_assisted_visual_review,reviewed
+M024,lumpy/IMG-20220830-WA0107_jpg.rf.fc00f2704cf401d07589d88c3d0bc6a6.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple image panels and rectangular overlay,ai_assisted_visual_review,reviewed
+M025,lumpy/IMG-20220830-WA0125_jpg.rf.35ba34ec3b2c923319b78a70803362d2.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple cattle and background panels,ai_assisted_visual_review,reviewed
+M026,lumpy/IMG-20220830-WA0125_jpg.rf.98460aaa07f16f6265476aa80a78971d.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple body regions and grayscale panel,ai_assisted_visual_review,reviewed
+M027,lumpy/IMG-20220830-WA0125_jpg.rf.dca8c38fdf430ef6719e42a52bc25e7d.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Different cattle and skin close-up regions,ai_assisted_visual_review,reviewed
+M028,lumpy/IMG-20220830-WA0126_jpg.rf.a9676fd5dbb54df949a2bce9549e5b3c.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Four image regions with rotation and overlay,ai_assisted_visual_review,reviewed
+M029,lumpy/IMG-20220830-WA0126_jpg.rf.c10ac4277f18c6cee438cfb8b22e1370.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple cattle photographs with high exposure,ai_assisted_visual_review,reviewed
+M030,lumpy/IMG-20220830-WA0126_jpg.rf.f8b8d23cff5ad913fbcdfd6aee6b387c.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Four separate cattle image regions,ai_assisted_visual_review,reviewed
+M031,lumpy/IMG-20220830-WA0127_jpg.rf.93f4a86399f5c7586a6c642f03b74bb6.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Repeated and misaligned cattle body sections,ai_assisted_visual_review,reviewed
+M032,lumpy/IMG-20220830-WA0127_jpg.rf.a9109dcd34649150bdf73af2aac91bdb.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple cattle photographs and grayscale region,ai_assisted_visual_review,reviewed
+M033,lumpy/IMG-20220830-WA0141_jpg.rf.8e54b1c33975fd7946b5b3d48956714d.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Repeated discontinuous body sections,ai_assisted_visual_review,reviewed
+M034,lumpy/IMG-20220830-WA0141_jpg.rf.b73eea825f0ee38a240b6bf5d9af0dcb.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Repeated cattle regions with excessive brightness,ai_assisted_visual_review,reviewed
+M035,lumpy/IMG-20220830-WA0141_jpg.rf.bb66c32f2c4e2d545d39f4082098cfba.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple photographs and feeding area fragments,ai_assisted_visual_review,reviewed
+M036,lumpy/IMG-20220830-WA0151_jpg.rf.4d124185f461957b1b966768c8c019f6.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple cattle photographs and skin close-ups,ai_assisted_visual_review,reviewed
+M037,lumpy/IMG-20220830-WA0151_jpg.rf.88e06ef4cf6c878afe71af79630b4a75.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple cattle photograph panels,ai_assisted_visual_review,reviewed
+M038,lumpy/IMG-20220830-WA0164_jpg.rf.2f49c1f7957f7bc8ee8d1682605e7a38.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Repeated and misaligned cattle regions,ai_assisted_visual_review,reviewed
+M039,lumpy/IMG-20220830-WA0164_jpg.rf.e60c0905c163792c6d3773766cd6f9e6.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple body-part photograph panels,ai_assisted_visual_review,reviewed
+M040,lumpy/IMG-20220830-WA0187_jpg.rf.1fa4335c08d60c6cf2cd0bc9176b6dd4.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Rotated composite with multiple cattle,ai_assisted_visual_review,reviewed
+M041,lumpy/IMG-20220830-WA0187_jpg.rf.74b5a27b1d262f14bf882656feb19b69.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Discontinuous cattle and background panels,ai_assisted_visual_review,reviewed
+M042,lumpy/IMG-20220830-WA0187_jpg.rf.87d8edca3de80b3227aec2db2bea061a.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple photographs visually matching M040,ai_assisted_visual_review,reviewed
+M043,lumpy/IMG-20220830-WA0189_jpg.rf.72213f604547d194560d7a49ee609368.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple cattle and background regions,ai_assisted_visual_review,reviewed
+M044,lumpy/IMG-20220830-WA0189_jpg.rf.f4b1f36e76c617dda60bd7cb083a71c2.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Discontinuous rectangular photograph regions,ai_assisted_visual_review,reviewed
+M045,lumpy/IMG-20220830-WA0190_jpg.rf.3934c0f0faff44cac87b42a25df66a1a.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Repeated and misaligned body sections,ai_assisted_visual_review,reviewed
+M046,lumpy/IMG-20220830-WA0190_jpg.rf.855aa3bbf8f40ff6982dadc452fd232b.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Multiple cattle photographs and skin regions,ai_assisted_visual_review,reviewed
+M047,lumpy/IMG-20220830-WA0191_jpg.rf.91635246cdec1d2df732c74f06e5ff7c.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Repeated fragmented cattle body regions,ai_assisted_visual_review,reviewed
+M048,lumpy/IMG-20220830-WA0191_jpg.rf.e16f13b0a46bcb69358e4b9f5c43e974.jpg,LSD,mosaic_composite,confirmed_mosaic,proposed_exclude_primary,Four distinct photograph panels,ai_assisted_visual_review,reviewed
+M049,lumpy/IMG-20220830-WA0192_jpg.rf.35fce0eee217d48a074aee7fa0a870f4.jpg,LSD,mosaic_composite,,,,,pending
+M050,lumpy/IMG-20220830-WA0192_jpg.rf.6945ea6bb56d08901d4cffc694d3fe61.jpg,LSD,mosaic_composite,,,,,pending
+M051,lumpy/IMG-20220830-WA0192_jpg.rf.72089c515eb2d3a85fc8ccfe2e8abce2.jpg,LSD,mosaic_composite,,,,,pending
+M052,lumpy/IMG-20220830-WA0194_jpg.rf.659c0431fd91facec94b1a56ebfaac71.jpg,LSD,mosaic_composite,,,,,pending
+M053,lumpy/IMG-20220830-WA0194_jpg.rf.aef26d2c5b15e14b7319b67f6cb0192d.jpg,LSD,mosaic_composite,,,,,pending
+M054,lumpy/IMG-20220830-WA0194_jpg.rf.de720943c6a00b35677c8f42850cfa52.jpg,LSD,mosaic_composite,,,,,pending
+M055,lumpy/IMG-20220830-WA0195_jpg.rf.d72777ffa737de3d50f736d8f8b42d35.jpg,LSD,mosaic_composite,,,,,pending
+M056,lumpy/IMG-20220830-WA0195_jpg.rf.d993eddaaa1ebf9e51c62395700d41de.jpg,LSD,mosaic_composite,,,,,pending
+M057,lumpy/IMG-20220830-WA0197_jpg.rf.42e245cdd43d55f02a3684c1f109f1a3.jpg,LSD,mosaic_composite,,,,,pending
+M058,lumpy/IMG-20220830-WA0197_jpg.rf.aa72d609bc7a212529c2b6cbe8974a07.jpg,LSD,mosaic_composite,,,,,pending
+M059,lumpy/IMG-20220830-WA0197_jpg.rf.d64c0c04572edf9876d1918dc5db5ca1.jpg,LSD,mosaic_composite,,,,,pending
+M060,lumpy/IMG-20220830-WA0200_jpg.rf.423a9f96248ab07efb4c166faa64d6f4.jpg,LSD,mosaic_composite,,,,,pending
+M061,lumpy/IMG-20220830-WA0200_jpg.rf.a66113a93a17a7b740b4c58aa8d0736e.jpg,LSD,mosaic_composite,,,,,pending
+M062,lumpy/IMG-20220830-WA0218_jpg.rf.42a684a5e9e3520569b2b056f0fab6a8.jpg,LSD,mosaic_composite,,,,,pending
+M063,lumpy/IMG-20220830-WA0218_jpg.rf.7cc001776d0a125104c33c37283b528e.jpg,LSD,mosaic_composite,,,,,pending
+M064,lumpy/IMG-20220830-WA0237_jpg.rf.67b890331214e23b4b0453143ac884bf.jpg,LSD,mosaic_composite,,,,,pending
+M065,lumpy/IMG-20220830-WA0237_jpg.rf.b31f37400f74544d4c3cbaffdb37a2e2.jpg,LSD,mosaic_composite,,,,,pending
+M066,lumpy/IMG-20220830-WA0238_jpg.rf.f3dcde574c76a5342e7a4c23687487e6.jpg,LSD,mosaic_composite,,,,,pending
+M067,lumpy/IMG-20220830-WA0238_jpg.rf.f65e2ee8ea44adb4f548d35f9cd548fb.jpg,LSD,mosaic_composite,,,,,pending
+M068,lumpy/IMG-20220830-WA0239_jpg.rf.26a519f81017517ea19a1533a8db8db9.jpg,LSD,mosaic_composite,,,,,pending
+M069,lumpy/IMG-20220830-WA0252_jpg.rf.07e5a974eae283446450cdfdab9323c2.jpg,LSD,mosaic_composite,,,,,pending
+M070,lumpy/IMG-20220830-WA0252_jpg.rf.b3ad2fc4e38c208b20716138abb24d5f.jpg,LSD,mosaic_composite,,,,,pending
+M071,lumpy/IMG-20220830-WA0255_jpg.rf.3e81ddc587f00828b0a7f6210b8d7935.jpg,LSD,mosaic_composite,,,,,pending
+M072,lumpy/IMG-20220830-WA0255_jpg.rf.fae49f7f0a89c5b341a10bfbc2ee504e.jpg,LSD,mosaic_composite,,,,,pending
+M073,lumpy/IMG_20220829_124417_jpg.rf.0a3e02972f58397688545e68bf03ee47.jpg,LSD,mosaic_composite,,,,,pending
+M074,lumpy/IMG_20220829_124417_jpg.rf.e80fe24592fec4745e5cc55f88afeb94.jpg,LSD,mosaic_composite,,,,,pending
+M075,lumpy/IMG_20220830_075746_jpg.rf.546abfc4c0bdccdafbbc06ae3a400006.jpg,LSD,mosaic_composite,,,,,pending
+M076,lumpy/IMG_20220830_075746_jpg.rf.c933977448c2ba014ea2775cd268c6dc.jpg,LSD,mosaic_composite,,,,,pending
+M077,lumpy/IMG_20220830_075746_jpg.rf.ff883060f28d903aff941c8b1f05c72f.jpg,LSD,mosaic_composite,,,,,pending
+M078,lumpy/IMG_20220830_081329_jpg.rf.7c16c68848d5eaf30fe47b94a73038e7.jpg,LSD,mosaic_composite,,,,,pending
+M079,lumpy/IMG_20220830_081329_jpg.rf.862d4e01725d171bcdc64d017667f064.jpg,LSD,mosaic_composite,,,,,pending
+M080,lumpy/IMG_20220830_081329_jpg.rf.e78ed768726a2aa8b42043b661a0e1fb.jpg,LSD,mosaic_composite,,,,,pending
+M081,lumpy/IMG_20220830_081402_jpg.rf.065d544fc24ba4f590cc696737980946.jpg,LSD,mosaic_composite,,,,,pending
+M082,lumpy/IMG_20220830_081402_jpg.rf.1444eaad4edc96f230b06d8c58464d53.jpg,LSD,mosaic_composite,,,,,pending
+M083,lumpy/IMG_20220830_081529_jpg.rf.243160334c224714899e9e40b597788c.jpg,LSD,mosaic_composite,,,,,pending
+M084,lumpy/IMG_20220830_081529_jpg.rf.c0835519af3532c9f1d067218d469e6f.jpg,LSD,mosaic_composite,,,,,pending
+M085,lumpy/IMG_20220830_081529_jpg.rf.de88277428f667c250c0044986026055.jpg,LSD,mosaic_composite,,,,,pending
+M086,lumpy/IMG_20220830_081709_jpg.rf.9a932e88287f4d526b49d63eee32e83c.jpg,LSD,mosaic_composite,,,,,pending
+M087,lumpy/IMG_20220830_081709_jpg.rf.ea313bf8ce78e459fc2feba8163826d1.jpg,LSD,mosaic_composite,,,,,pending
+M088,lumpy/IMG_20220830_081728_jpg.rf.1334428e921268f08553bf9498ac14b1.jpg,LSD,mosaic_composite,,,,,pending
+M089,lumpy/IMG_20220830_081728_jpg.rf.ca982a8bf731b31f36944d00c00d5b78.jpg,LSD,mosaic_composite,,,,,pending
+M090,lumpy/IMG_20220830_081728_jpg.rf.e16602e25ee87d8a0113970bf3912a0e.jpg,LSD,mosaic_composite,,,,,pending
+M091,lumpy/IMG_20220830_103804_jpg.rf.3f1ad6e5ab7e404f41f12e43c4479314.jpg,LSD,mosaic_composite,,,,,pending
+M092,lumpy/IMG_20220830_103804_jpg.rf.f95d4d99d7a31dfe751d1e758cb58ce7.jpg,LSD,mosaic_composite,,,,,pending
+M093,lumpy/IMG_20220830_104851_jpg.rf.860ea9aa63c3f2c03616f38bce0d14be.jpg,LSD,mosaic_composite,,,,,pending
+M094,lumpy/IMG_20220830_104851_jpg.rf.eb3bb0c43c13a95f74d308e99570bd35.jpg,LSD,mosaic_composite,,,,,pending
+M095,lumpy/IMG_20220830_105903_jpg.rf.064f0169d81bcf87b04bc1a179ec75e1.jpg,LSD,mosaic_composite,,,,,pending
+M096,lumpy/IMG_20220830_105903_jpg.rf.09aca6068e731d99d81e428ac82832c4.jpg,LSD,mosaic_composite,,,,,pending
+M097,lumpy/IMG_20220830_105903_jpg.rf.8c3346a4835ed7a8b9af0e8e665b02ef.jpg,LSD,mosaic_composite,,,,,pending
+M098,lumpy/IMG_20220830_105903_jpg.rf.d41861ffbdf44613b78e7c8647521bb9.jpg,LSD,mosaic_composite,,,,,pending
+M099,lumpy/IMG_20220830_110005_jpg.rf.0df1b03aef21cd444eb9b81a490b6ff2.jpg,LSD,mosaic_composite,,,,,pending
+M100,lumpy/IMG_20220830_110005_jpg.rf.6614165c19307865766ee9b3d39a9cfa.jpg,LSD,mosaic_composite,,,,,pending
+M101,lumpy/IMG_20220830_110005_jpg.rf.da16616218b887dbc0123d60f9ce6898.jpg,LSD,mosaic_composite,,,,,pending
+M102,lumpy/IMG_20220830_113832_jpg.rf.6a9036d3fdd32c090cd82f1725249496.jpg,LSD,mosaic_composite,,,,,pending
+M103,lumpy/IMG_20220830_113832_jpg.rf.8cc1823fd9c9671d19304271baaed027.jpg,LSD,mosaic_composite,,,,,pending
+M104,lumpy/IMG_20220906_172416_jpg.rf.154a1656189d70a92d099248c4c81f6f.jpg,LSD,mosaic_composite,,,,,pending
+M105,lumpy/IMG_20220906_172416_jpg.rf.57051d86568607adfbc6c3e71638b901.jpg,LSD,mosaic_composite,,,,,pending
+M106,lumpy/IMG_20220906_172416_jpg.rf.699c16b6e03c7d7e0959950450cb1724.jpg,LSD,mosaic_composite,,,,,pending
+M107,lumpy/IMG_20220907_184051_jpg.rf.1172ed6a2b8d8c032d5041bed86ba517.jpg,LSD,mosaic_composite,,,,,pending
+M108,lumpy/IMG_20220907_184051_jpg.rf.290759e54764206d171cd3a0dc22fbb0.jpg,LSD,mosaic_composite,,,,,pending

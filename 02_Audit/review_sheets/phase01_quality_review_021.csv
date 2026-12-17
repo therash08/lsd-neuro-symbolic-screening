@@ -1,0 +1,22 @@
+review_id,relative_path,study_class,sharpness,brightness,contrast,reasons,quality_decision,review_note,review_basis,label_action,photo_group_id
+Q001,lumpy/Lumpy_Skin_322-resized.jpg,LSD,1.74,80.11,51.84,Low sharpness,proposed_exclude_primary,severe_blur_insufficient_detail,ai_assisted_visual_review,preserve_original_label,pg_78d0e420d7b6cce9
+Q002,lumpy/Lumpy_Skin_10-resized.jpg,LSD,3.12,156.12,52.61,Low sharpness,proposed_exclude_primary,blurred_facial_closeup,ai_assisted_visual_review,preserve_original_label,pg_db7a57b0f5755de2
+Q003,lumpy/Lumpy_Skin_32-resized.jpg,LSD,4.22,151.59,62.36,Low sharpness,retain_for_review,visible_detail_despite_quality_limitations,ai_assisted_visual_review,preserve_original_label,pg_9eb78ae2afb229af
+Q004,healthy/RedDanecattle36.jpg,Healthy,5.6,84.21,58.37,Low sharpness,further_review,artificial_background_and_blur,ai_assisted_visual_review,preserve_original_label,pg_7a945dc9ea2cda60
+Q005,lumpy/img2090_jpg.rf.82b0f93b56f998024a6752ee1a85bd87.jpg,LSD,67.25,22.96,37.93,"Low brightness, High dark pixels",proposed_exclude_primary,severe_darkness_and_overlay,ai_assisted_visual_review,preserve_original_label,pg_830fba71dcc41dca
+Q006,lumpy/LS-31_JPG_jpg.rf.7ad4cb649b78839d638946bb49a823e9.jpg,LSD,15.13,24.3,25.68,Low brightness,retain_for_review,visible_detail_despite_quality_limitations,ai_assisted_visual_review,preserve_original_label,pg_b53aa05a2dddc2a6
+Q007,lumpy/IMG-20220830-WA0239_jpg.rf.ddb82706f04c81de0cc40fcd6b338409.jpg,LSD,141.13,26.57,35.07,Low brightness,proposed_exclude_primary,insufficient_cattle_visibility,ai_assisted_visual_review,preserve_original_label,pg_3b21f9290b5171a4
+Q008,lumpy/LS-18_jpg.rf.0a7100893b917d71760fe668a1d97c1d.jpg,LSD,312.23,27.59,43.75,"Low brightness, High dark pixels",retain_for_review,visible_detail_despite_quality_limitations,ai_assisted_visual_review,preserve_original_label,pg_098542609a5b64d3
+Q009,healthy/imgs479.jpg,Healthy,254.7,249.77,26.44,"High brightness, High bright pixels",proposed_exclude_primary,line_drawing,ai_assisted_visual_review,preserve_original_label,pg_2f7e05c8c5ec9002
+Q010,healthy/imgs465.jpg,Healthy,146.99,237.81,36.78,High brightness,proposed_exclude_primary,medical_illustration,ai_assisted_visual_review,preserve_original_label,pg_b3339b17747f2ed7
+Q011,healthy/HolsteinFriesiancattle123.jpg,Healthy,88.02,237.42,44.47,High brightness,further_review,watermarked_cattle_cutout,ai_assisted_visual_review,preserve_original_label,pg_b845ece5768dad26
+Q012,healthy/imgs408.jpg,Healthy,61.05,235.18,34.59,High brightness,proposed_exclude_primary,book_cover,ai_assisted_visual_review,preserve_original_label,pg_bd8a9e47bca3e79e
+Q013,lumpy/LS-9_jpg.rf.4d6cac21eba77b1036d8fcf21ce87db2.jpg,LSD,55.48,229.46,21.07,Low contrast,further_review,severe_overexposure,ai_assisted_visual_review,preserve_original_label,pg_67320a5eeb939d39
+Q014,lumpy/img1541_jpg.rf.cedbaaf1a7889b951cc683a2e1f54e78.jpg,LSD,16.27,112.96,21.34,Low contrast,retain_for_review,visible_detail_despite_quality_limitations,ai_assisted_visual_review,preserve_original_label,pg_6167566d4ee9bc9f
+Q015,lumpy/img1296(1).jpg,LSD,18.34,169.44,21.95,Low contrast,further_review,eye_dominant_closeup,ai_assisted_visual_review,preserve_original_label,pg_9053b5102d798727
+Q016,lumpy/Lumpy_Skin_150_png.rf.02bb954c82600a04f91097c5444873d8.jpg,LSD,6.83,91.76,23.21,Low contrast,proposed_exclude_primary,suspected_microscopy_image,ai_assisted_visual_review,preserve_original_label,pg_cefd791a2b18e418
+Q017,lumpy/LS-7_jpg.rf.4afc7f40a54ee11b8277e6144266bc3e.jpg,LSD,42.89,37.09,53.25,High dark pixels,retain_for_review,visible_detail_despite_quality_limitations,ai_assisted_visual_review,preserve_original_label,pg_0410497e7456d67b
+Q018,lumpy/LS-7_jpg.rf.b7b9cb2e20fc51d039be143e0983e5f1.jpg,LSD,61.01,34.09,49.8,High dark pixels,retain_for_review,visible_detail_despite_quality_limitations,ai_assisted_visual_review,preserve_original_label,pg_0410497e7456d67b
+Q019,healthy/imgs324.png,Healthy,365.9,226.46,71.4,High bright pixels,proposed_exclude_primary,commercial_logos,ai_assisted_visual_review,preserve_original_label,pg_b611a34322074ad0
+Q020,healthy/imgs039.jpg,Healthy,527.62,230.6,59.63,High bright pixels,proposed_exclude_primary,infographic,ai_assisted_visual_review,preserve_original_label,pg_1848b416a8149099
+Q021,healthy/imgs463.jpg,Healthy,176.47,223.37,69.32,High bright pixels,proposed_exclude_primary,promotional_graphic,ai_assisted_visual_review,preserve_original_label,pg_b67da02ebbec327d
