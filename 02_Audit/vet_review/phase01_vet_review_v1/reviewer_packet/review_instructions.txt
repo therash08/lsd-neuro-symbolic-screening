@@ -1,0 +1,33 @@
+BLINDED VETERINARY IMAGE REVIEW
+
+Evaluate each image independently.
+Do not consult the original dataset labels.
+
+SPECIES_ASSESSMENT:
+CATTLE
+OTHER
+UNCERTAIN
+
+IMAGE_ASSESSABILITY:
+ASSESSABLE
+LIMITED
+NOT_ASSESSABLE
+
+VISUAL_ASSESSMENT:
+LSD_COMPATIBLE
+NO_VISIBLE_LSD_SIGNS
+UNCERTAIN
+NOT_ASSESSABLE
+
+Use UNCERTAIN when the visible evidence
+is insufficient for a confident assessment.
+
+Absence of visible signs does not establish
+that the animal is disease-free.
+
+Provide comments for uncertain or
+non-assessable images.
+
+Complete reviewer ID and review date.
+
+Do not change review IDs or image filenames.

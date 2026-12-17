@@ -1,0 +1,8 @@
+study_class,quality_decision,image_count,class_total,percentage_of_class
+Healthy,proposed_exclude_duplicate,25,1208,2.07
+Healthy,proposed_exclude_primary,534,1208,44.21
+Healthy,provisional_retain,649,1208,53.73
+LSD,further_quality_review,3,895,0.34
+LSD,proposed_exclude_duplicate,255,895,28.49
+LSD,proposed_exclude_primary,258,895,28.83
+LSD,provisional_retain,379,895,42.35

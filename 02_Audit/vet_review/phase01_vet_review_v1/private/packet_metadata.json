@@ -1,0 +1,11 @@
+{
+    "source_manifest": "D:\\lsd_journal\\02_Audit\\manifests\\phase01_primary_candidates_pre_vet_v1.csv",
+    "source_manifest_sha256": "fda26c85ab00a2bdd4f7868e22b4d652369c6631baf0d9e2c672096fc22f15a3",
+    "random_seed": 42,
+    "total_images": 1028,
+    "mixed_label_families": [
+        "F0193"
+    ],
+    "veterinary_validation": "PENDING",
+    "final_split_created": false
+}
