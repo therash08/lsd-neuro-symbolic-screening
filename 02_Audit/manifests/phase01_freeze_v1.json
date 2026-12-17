@@ -1,0 +1,38 @@
+{
+  "phase": "01_data_preparation",
+  "version": "v1",
+  "date": "2026-12-17",
+  "files": {
+    "02_Audit/review_sheets/phase01_final_quality_2103_v2.csv": "456e0df7f4a31f657cdb6d6bc6bc9d8b8647cc02ad2b30fd2636ecfc86cfbd10",
+    "02_Audit/dup_audit/phase01_links_v1.csv": "7cd647baa751cd2e5123e548f0ccbea43455579e9bcafa8ac136d18269fae41b",
+    "02_Audit/dup_audit/phase01_dup_audit_verdicts_v1.csv": "2c8dacb291a9ddda885302834f6c361834a86352792d6a1a4c9804f8cd2ae759",
+    "02_Audit/dup_audit/phase01_dup_audit_pairs_v1.csv": "65b0def6da707cc9462d460ee881cd2ff0ad2634621dc4740121be6d1681a322",
+    "02_Audit/review_sheets/phase01_final_quality_1983.csv": "a9a0c7e6e4210def9cb0ea58eee3ccb7ad105444058b24e0b9e277d1a7cc44e3",
+    "02_Audit/manifests/phase01_recovered_dataset_2103.csv": "fecc94eef27a33bd83720e4d07504aed1c6ba20e99966ceb50a5c78ed4daea03",
+    "02_Audit/manifests/phase01_image_integrity.csv": "148d1a39fdd35fa6d2e6ab8cb05c346842c072718f79ef7c557595da1a77d4fd",
+    "02_Audit/manifests/phase01_clean_manifest_v1.csv": "8a44bd3bb5fa0e683dc31f033bf7e86ed8cbba5594d894097536551f3b0a5ad2"
+  },
+  "counts": {
+    "dataset_images": 2103,
+    "decisions": {
+      "provisional_retain": 1028,
+      "proposed_exclude_primary": 792,
+      "proposed_exclude_duplicate": 280,
+      "further_quality_review": 3
+    },
+    "primary_by_class": {
+      "Healthy": 649,
+      "LSD": 379
+    },
+    "pending_species_review": [
+      "V0462",
+      "V0854",
+      "V0948"
+    ],
+    "primary_families": 1006,
+    "cross_class_families": [
+      "F0193"
+    ]
+  },
+  "notes": "Labels are folder labels, unchanged. Decisions are AI-assisted visual review; species of the pending images needs an independent (veterinary) check."
+}
