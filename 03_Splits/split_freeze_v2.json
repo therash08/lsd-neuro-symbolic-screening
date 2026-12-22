@@ -1,0 +1,39 @@
+{
+  "phase": "02_split",
+  "version": "v2",
+  "date": "2026-12-22",
+  "status": "test fold locked",
+  "replaces": {
+    "file": "split_manifest_v1.csv",
+    "sha256": "50e02421cae5b7deb2980493c4a4557316a0054856081cf9e81de66b77b51653",
+    "freeze_sha256": "f8ac0f5ccf36b0cdc2bf1caa1e28d4a457b4b7c389473f299db3b6263f4df8c5",
+    "reason": "same-animal photos crossed test and development; found before any model was trained"
+  },
+  "test_image_access": "test images were viewed before any training, only to check for same-animal leakage",
+  "method": "StratifiedGroupKFold(n_splits=5, shuffle=True) on group_id; test = fold 0, seed 42; dev seeds [0, 1, 2]; inner validation = fold 0 of 7, seed 100*s+f; rows sorted by image_id",
+  "sklearn": "1.9.1",
+  "manifest_v3_sha256": "3b3865d2415de6a3ac7b328da1749601447b226753d55d7c958792c50e26da3e",
+  "links_sha256": "37b6a89532e8f0d5dac1a6a31c1887738ec3a4992eacc43dde0d549af4142588",
+  "split_manifest_sha256": "94ec797cfb3b6efd20599069549c29a6d3ebc84bb28e2b76f8eaa7e4e2cbfa19",
+  "test_ids_sha256": "262216260888536e8ecd1be8151778737304b895848432d26ae650913f505f4a",
+  "links": {
+    "same_animal": 19,
+    "unsure_same_animal": 10,
+    "same_scene": 2
+  },
+  "groups": 978,
+  "counts": {
+    "dev": {
+      "Healthy": 520,
+      "LSD": 304
+    },
+    "test": {
+      "Healthy": 130,
+      "LSD": 77
+    }
+  },
+  "max_class_share_difference_points": 0.78,
+  "gate_G1": "passed",
+  "limitation": "No animal identifiers exist; same-animal photos that look different may remain unlinked.",
+  "rule": "Test images are used once, in Phase 6, after every model, rule and threshold is frozen."
+}

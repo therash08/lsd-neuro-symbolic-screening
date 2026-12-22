@@ -1,0 +1,32 @@
+{
+  "disagreements": 43,
+  "changed": 2,
+  "changed_rows": [
+    {
+      "blind_id": "A034",
+      "image_id": "V0993",
+      "study_class": "Healthy",
+      "ai_decision": "EXCLUDE",
+      "final_decision": "KEEP"
+    },
+    {
+      "blind_id": "A061",
+      "image_id": "V1667",
+      "study_class": "Healthy",
+      "ai_decision": "EXCLUDE",
+      "final_decision": "KEEP"
+    }
+  ],
+  "by_group": {
+    "screening kept: clear rule": 29,
+    "screening kept: borderline": 12,
+    "changed: screening broke rule": 2
+  },
+  "final_matches": {
+    "screening": 41,
+    "author": 2
+  },
+  "rule": "Change the screening decision only where it clearly broke the written rules; borderline keeps screening.",
+  "adjudicated_by": "Author (final decision), with Claude assistance",
+  "manifest_changed": 0
+}

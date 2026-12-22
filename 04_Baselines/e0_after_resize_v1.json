@@ -1,0 +1,27 @@
+{
+  "experiment": "E0_after_resize",
+  "version": "v1",
+  "split_manifest_sha256": "94ec797cfb3b6efd20599069549c29a6d3ebc84bb28e2b76f8eaa7e4e2cbfa19",
+  "image_list_sha256": "bdbc95e40d6ed3030da04a18495ab36518f86c0b3b100158527771eb5968353c",
+  "test_images_used": 0,
+  "results": {
+    "shape_only": {
+      "balanced_accuracy_mean": 0.545,
+      "balanced_accuracy_std": 0.032,
+      "auroc_mean": 0.573,
+      "auroc_std": 0.027
+    },
+    "sharpness_only": {
+      "balanced_accuracy_mean": 0.584,
+      "balanced_accuracy_std": 0.046,
+      "auroc_mean": 0.622,
+      "auroc_std": 0.054
+    },
+    "shape_and_sharpness": {
+      "balanced_accuracy_mean": 0.604,
+      "balanced_accuracy_std": 0.044,
+      "auroc_mean": 0.643,
+      "auroc_std": 0.048
+    }
+  }
+}

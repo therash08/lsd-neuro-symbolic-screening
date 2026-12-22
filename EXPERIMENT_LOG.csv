@@ -1,0 +1,196 @@
+﻿experiment,model,pictures,split,part,run,balanced_accuracy,lsd_sensitivity,specificity,auroc,threshold,best_epoch,epochs,seconds
+E0 metadata only,size_only_forest,none,split_manifest_v2,"development, held-out fold",s0_f0,0.8281,0.8197,0.8365,0.9023,,,,
+E0 metadata only,size_only_forest,none,split_manifest_v2,"development, held-out fold",s0_f1,0.8699,0.8167,0.9231,0.94,,,,
+E0 metadata only,size_only_forest,none,split_manifest_v2,"development, held-out fold",s0_f2,0.7715,0.918,0.625,0.9,,,,
+E0 metadata only,size_only_forest,none,split_manifest_v2,"development, held-out fold",s0_f3,0.8488,0.8033,0.8942,0.8976,,,,
+E0 metadata only,size_only_forest,none,split_manifest_v2,"development, held-out fold",s0_f4,0.7846,0.6557,0.9135,0.8674,,,,
+E0 metadata only,size_only_forest,none,split_manifest_v2,"development, held-out fold",s1_f0,0.8219,0.8361,0.8077,0.8964,,,,
+E0 metadata only,size_only_forest,none,split_manifest_v2,"development, held-out fold",s1_f1,0.8516,0.7705,0.9327,0.9391,,,,
+E0 metadata only,size_only_forest,none,split_manifest_v2,"development, held-out fold",s1_f2,0.7571,0.7833,0.7308,0.8399,,,,
+E0 metadata only,size_only_forest,none,split_manifest_v2,"development, held-out fold",s1_f3,0.8589,0.8525,0.8654,0.9381,,,,
+E0 metadata only,size_only_forest,none,split_manifest_v2,"development, held-out fold",s1_f4,0.855,0.7869,0.9231,0.9131,,,,
+E0 metadata only,size_only_forest,none,split_manifest_v2,"development, held-out fold",s2_f0,0.8179,0.7705,0.8654,0.8798,,,,
+E0 metadata only,size_only_forest,none,split_manifest_v2,"development, held-out fold",s2_f1,0.8445,0.8525,0.8365,0.9423,,,,
+E0 metadata only,size_only_forest,none,split_manifest_v2,"development, held-out fold",s2_f2,0.8473,0.8197,0.875,0.8851,,,,
+E0 metadata only,size_only_forest,none,split_manifest_v2,"development, held-out fold",s2_f3,0.8151,0.8033,0.8269,0.8812,,,,
+E0 metadata only,size_only_forest,none,split_manifest_v2,"development, held-out fold",s2_f4,0.8853,0.8667,0.9038,0.9392,,,,
+E0 metadata only,metadata_logistic,none,split_manifest_v2,"development, held-out fold",s0_f0,0.814,0.7049,0.9231,0.8737,,,,
+E0 metadata only,metadata_logistic,none,split_manifest_v2,"development, held-out fold",s0_f1,0.8571,0.7333,0.9808,0.9139,,,,
+E0 metadata only,metadata_logistic,none,split_manifest_v2,"development, held-out fold",s0_f2,0.8431,0.8689,0.8173,0.8901,,,,
+E0 metadata only,metadata_logistic,none,split_manifest_v2,"development, held-out fold",s0_f3,0.7973,0.7869,0.8077,0.8726,,,,
+E0 metadata only,metadata_logistic,none,split_manifest_v2,"development, held-out fold",s0_f4,0.7803,0.7049,0.8558,0.8799,,,,
+E0 metadata only,metadata_logistic,none,split_manifest_v2,"development, held-out fold",s1_f0,0.7777,0.9016,0.6538,0.8718,,,,
+E0 metadata only,metadata_logistic,none,split_manifest_v2,"development, held-out fold",s1_f1,0.842,0.7705,0.9135,0.9158,,,,
+E0 metadata only,metadata_logistic,none,split_manifest_v2,"development, held-out fold",s1_f2,0.7801,0.7333,0.8269,0.828,,,,
+E0 metadata only,metadata_logistic,none,split_manifest_v2,"development, held-out fold",s1_f3,0.8462,0.7213,0.9712,0.9144,,,,
+E0 metadata only,metadata_logistic,none,split_manifest_v2,"development, held-out fold",s1_f4,0.8632,0.8033,0.9231,0.8909,,,,
+E0 metadata only,metadata_logistic,none,split_manifest_v2,"development, held-out fold",s2_f0,0.7435,0.8525,0.6346,0.8521,,,,
+E0 metadata only,metadata_logistic,none,split_manifest_v2,"development, held-out fold",s2_f1,0.8477,0.7049,0.9904,0.9119,,,,
+E0 metadata only,metadata_logistic,none,split_manifest_v2,"development, held-out fold",s2_f2,0.8188,0.7049,0.9327,0.8846,,,,
+E0 metadata only,metadata_logistic,none,split_manifest_v2,"development, held-out fold",s2_f3,0.801,0.6885,0.9135,0.8671,,,,
+E0 metadata only,metadata_logistic,none,split_manifest_v2,"development, held-out fold",s2_f4,0.8628,0.7833,0.9423,0.9232,,,,
+E0 metadata only,metadata_forest,none,split_manifest_v2,"development, held-out fold",s0_f0,0.829,0.7541,0.9038,0.8971,,,,
+E0 metadata only,metadata_forest,none,split_manifest_v2,"development, held-out fold",s0_f1,0.8843,0.8167,0.9519,0.9308,,,,
+E0 metadata only,metadata_forest,none,split_manifest_v2,"development, held-out fold",s0_f2,0.7834,0.8361,0.7308,0.8669,,,,
+E0 metadata only,metadata_forest,none,split_manifest_v2,"development, held-out fold",s0_f3,0.7614,0.5902,0.9327,0.9046,,,,
+E0 metadata only,metadata_forest,none,split_manifest_v2,"development, held-out fold",s0_f4,0.7948,0.7049,0.8846,0.8955,,,,
+E0 metadata only,metadata_forest,none,split_manifest_v2,"development, held-out fold",s1_f0,0.8372,0.7705,0.9038,0.8975,,,,
+E0 metadata only,metadata_forest,none,split_manifest_v2,"development, held-out fold",s1_f1,0.8584,0.8033,0.9135,0.9306,,,,
+E0 metadata only,metadata_forest,none,split_manifest_v2,"development, held-out fold",s1_f2,0.7728,0.7667,0.7788,0.84,,,,
+E0 metadata only,metadata_forest,none,split_manifest_v2,"development, held-out fold",s1_f3,0.8157,0.8525,0.7788,0.9226,,,,
+E0 metadata only,metadata_forest,none,split_manifest_v2,"development, held-out fold",s1_f4,0.8555,0.8361,0.875,0.9053,,,,
+E0 metadata only,metadata_forest,none,split_manifest_v2,"development, held-out fold",s2_f0,0.8247,0.8033,0.8462,0.8565,,,,
+E0 metadata only,metadata_forest,none,split_manifest_v2,"development, held-out fold",s2_f1,0.8536,0.8033,0.9038,0.9317,,,,
+E0 metadata only,metadata_forest,none,split_manifest_v2,"development, held-out fold",s2_f2,0.8372,0.7705,0.9038,0.8886,,,,
+E0 metadata only,metadata_forest,none,split_manifest_v2,"development, held-out fold",s2_f3,0.8185,0.8197,0.8173,0.877,,,,
+E0 metadata only,metadata_forest,none,split_manifest_v2,"development, held-out fold",s2_f4,0.8782,0.8333,0.9231,0.9254,,,,
+baseline,resnet18,full picture,split_manifest_v2,"development, held-out fold",s0_f0,0.9259,0.9672,0.8846,0.9784,0.22,6.0,13.0,37.4283
+baseline,resnet18,full picture,split_manifest_v2,"development, held-out fold",s0_f1,0.9051,0.9833,0.8269,0.98,0.195,1.0,8.0,19.5724
+baseline,resnet18,full picture,split_manifest_v2,"development, held-out fold",s0_f2,0.9124,0.9016,0.9231,0.9834,0.435,4.0,11.0,25.1086
+baseline,resnet18,full picture,split_manifest_v2,"development, held-out fold",s0_f3,0.933,0.8852,0.9808,0.9834,0.465,1.0,8.0,17.9231
+baseline,resnet18,full picture,split_manifest_v2,"development, held-out fold",s0_f4,0.8748,0.8361,0.9135,0.9582,0.67,2.0,9.0,19.9292
+baseline,resnet18,full picture,split_manifest_v2,"development, held-out fold",s1_f0,0.9152,0.8689,0.9615,0.9672,0.525,2.0,9.0,20.4977
+baseline,resnet18,full picture,split_manifest_v2,"development, held-out fold",s1_f1,0.838,0.7049,0.9712,0.9721,0.75,7.0,14.0,32.4574
+baseline,resnet18,full picture,split_manifest_v2,"development, held-out fold",s1_f2,0.8776,0.9667,0.7885,0.9671,0.2,3.0,10.0,22.1468
+baseline,resnet18,full picture,split_manifest_v2,"development, held-out fold",s1_f3,0.9446,0.918,0.9712,0.9905,0.905,2.0,9.0,18.0616
+baseline,resnet18,full picture,split_manifest_v2,"development, held-out fold",s1_f4,0.9239,0.9344,0.9135,0.9844,0.34,2.0,9.0,17.0972
+baseline,resnet18,full picture,split_manifest_v2,"development, held-out fold",s2_f0,0.9109,0.918,0.9038,0.974,0.595,1.0,8.0,14.5195
+baseline,resnet18,full picture,split_manifest_v2,"development, held-out fold",s2_f1,0.8183,0.6557,0.9808,0.9697,0.89,4.0,11.0,19.8604
+baseline,resnet18,full picture,split_manifest_v2,"development, held-out fold",s2_f2,0.9384,0.9344,0.9423,0.9861,0.57,8.0,15.0,29.0442
+baseline,resnet18,full picture,split_manifest_v2,"development, held-out fold",s2_f3,0.8985,0.9508,0.8462,0.9548,0.1,5.0,12.0,23.1393
+baseline,resnet18,full picture,split_manifest_v2,"development, held-out fold",s2_f4,0.9474,0.9333,0.9615,0.9845,0.595,8.0,15.0,29.6943
+baseline,resnet50,full picture,split_manifest_v2,"development, held-out fold",s0_f0,0.935,0.918,0.9519,0.9814,0.5,1.0,8.0,36.381
+baseline,resnet50,full picture,split_manifest_v2,"development, held-out fold",s0_f1,0.9365,0.95,0.9231,0.9853,0.495,2.0,9.0,30.1452
+baseline,resnet50,full picture,split_manifest_v2,"development, held-out fold",s0_f2,0.9177,0.9508,0.8846,0.9779,0.235,1.0,8.0,27.2582
+baseline,resnet50,full picture,split_manifest_v2,"development, held-out fold",s0_f3,0.9152,0.8689,0.9615,0.9753,0.75,1.0,8.0,27.2464
+baseline,resnet50,full picture,split_manifest_v2,"development, held-out fold",s0_f4,0.8456,0.9508,0.7404,0.959,0.3,1.0,8.0,26.9647
+baseline,resnet50,full picture,split_manifest_v2,"development, held-out fold",s1_f0,0.8804,0.7705,0.9904,0.9743,0.87,2.0,9.0,31.2843
+baseline,resnet50,full picture,split_manifest_v2,"development, held-out fold",s1_f1,0.8974,0.8525,0.9423,0.9792,0.45,10.0,17.0,60.753
+baseline,resnet50,full picture,split_manifest_v2,"development, held-out fold",s1_f2,0.9019,0.9,0.9038,0.9689,0.54,2.0,9.0,36.6255
+baseline,resnet50,full picture,split_manifest_v2,"development, held-out fold",s1_f3,0.9061,0.918,0.8942,0.9764,0.84,2.0,9.0,32.879
+baseline,resnet50,full picture,split_manifest_v2,"development, held-out fold",s1_f4,0.9321,0.9508,0.9135,0.9866,0.51,4.0,11.0,39.7959
+baseline,resnet50,full picture,split_manifest_v2,"development, held-out fold",s2_f0,0.9384,0.9344,0.9423,0.9777,0.75,13.0,20.0,68.6704
+baseline,resnet50,full picture,split_manifest_v2,"development, held-out fold",s2_f1,0.8366,0.7213,0.9519,0.9595,0.875,6.0,13.0,47.4002
+baseline,resnet50,full picture,split_manifest_v2,"development, held-out fold",s2_f2,0.9437,0.9836,0.9038,0.9898,0.37,3.0,10.0,38.5594
+baseline,resnet50,full picture,split_manifest_v2,"development, held-out fold",s2_f3,0.8598,0.7869,0.9327,0.9675,0.92,5.0,12.0,41.9958
+baseline,resnet50,full picture,split_manifest_v2,"development, held-out fold",s2_f4,0.9391,0.9167,0.9615,0.9862,0.26,6.0,13.0,47.8734
+baseline,densenet121,full picture,split_manifest_v2,"development, held-out fold",s0_f0,0.9288,0.9344,0.9231,0.9866,0.415,3.0,10.0,51.6242
+baseline,densenet121,full picture,split_manifest_v2,"development, held-out fold",s0_f1,0.9401,0.9667,0.9135,0.9904,0.465,5.0,12.0,60.5309
+baseline,densenet121,full picture,split_manifest_v2,"development, held-out fold",s0_f2,0.9336,0.9344,0.9327,0.9877,0.335,4.0,11.0,55.4298
+baseline,densenet121,full picture,split_manifest_v2,"development, held-out fold",s0_f3,0.9005,0.9836,0.8173,0.9839,0.21,2.0,9.0,46.7312
+baseline,densenet121,full picture,split_manifest_v2,"development, held-out fold",s0_f4,0.9109,0.918,0.9038,0.9707,0.56,13.0,20.0,106.1801
+baseline,densenet121,full picture,split_manifest_v2,"development, held-out fold",s1_f0,0.8906,0.8197,0.9615,0.974,0.79,2.0,9.0,45.4848
+baseline,densenet121,full picture,split_manifest_v2,"development, held-out fold",s1_f1,0.8298,0.6885,0.9712,0.9738,0.91,4.0,11.0,45.4502
+baseline,densenet121,full picture,split_manifest_v2,"development, held-out fold",s1_f2,0.9051,0.9833,0.8269,0.9849,0.13,4.0,11.0,58.5965
+baseline,densenet121,full picture,split_manifest_v2,"development, held-out fold",s1_f3,0.9239,0.9344,0.9135,0.9861,0.415,3.0,10.0,57.7468
+baseline,densenet121,full picture,split_manifest_v2,"development, held-out fold",s1_f4,0.9437,0.9836,0.9038,0.9864,0.235,11.0,18.0,90.389
+baseline,densenet121,full picture,split_manifest_v2,"development, held-out fold",s2_f0,0.9211,0.9672,0.875,0.9805,0.13,11.0,18.0,89.1469
+baseline,densenet121,full picture,split_manifest_v2,"development, held-out fold",s2_f1,0.9036,0.8361,0.9712,0.9708,0.8,10.0,17.0,77.3869
+baseline,densenet121,full picture,split_manifest_v2,"development, held-out fold",s2_f2,0.9369,0.9508,0.9231,0.9923,0.35,9.0,16.0,77.2417
+baseline,densenet121,full picture,split_manifest_v2,"development, held-out fold",s2_f3,0.9109,0.918,0.9038,0.9672,0.325,14.0,21.0,100.1901
+baseline,densenet121,full picture,split_manifest_v2,"development, held-out fold",s2_f4,0.9606,0.95,0.9712,0.9849,0.38,3.0,10.0,46.3946
+baseline,mobilenet_v2,full picture,split_manifest_v2,"development, held-out fold",s0_f0,0.9321,0.9508,0.9135,0.9844,0.475,2.0,9.0,50.6922
+baseline,mobilenet_v2,full picture,split_manifest_v2,"development, held-out fold",s0_f1,0.9532,0.9833,0.9231,0.9934,0.42,3.0,10.0,21.9012
+baseline,mobilenet_v2,full picture,split_manifest_v2,"development, held-out fold",s0_f2,0.9005,0.9836,0.8173,0.9847,0.18,2.0,9.0,19.8207
+baseline,mobilenet_v2,full picture,split_manifest_v2,"development, held-out fold",s0_f3,0.9234,0.8852,0.9615,0.9727,0.55,1.0,8.0,17.5417
+baseline,mobilenet_v2,full picture,split_manifest_v2,"development, held-out fold",s0_f4,0.8685,0.8525,0.8846,0.9519,0.29,9.0,16.0,35.3439
+baseline,mobilenet_v2,full picture,split_manifest_v2,"development, held-out fold",s1_f0,0.9002,0.8197,0.9808,0.9781,0.785,2.0,9.0,26.6866
+baseline,mobilenet_v2,full picture,split_manifest_v2,"development, held-out fold",s1_f1,0.8346,0.6885,0.9808,0.9708,0.89,5.0,12.0,26.1234
+baseline,mobilenet_v2,full picture,split_manifest_v2,"development, held-out fold",s1_f2,0.884,0.8833,0.8846,0.9604,0.555,1.0,8.0,17.28
+baseline,mobilenet_v2,full picture,split_manifest_v2,"development, held-out fold",s1_f3,0.9369,0.9508,0.9231,0.9913,0.485,2.0,9.0,19.1543
+baseline,mobilenet_v2,full picture,split_manifest_v2,"development, held-out fold",s1_f4,0.9302,0.918,0.9423,0.9812,0.615,2.0,9.0,19.3167
+baseline,mobilenet_v2,full picture,split_manifest_v2,"development, held-out fold",s2_f0,0.9022,0.8525,0.9519,0.9797,0.875,2.0,9.0,19.2456
+baseline,mobilenet_v2,full picture,split_manifest_v2,"development, held-out fold",s2_f1,0.8776,0.8033,0.9519,0.9686,0.545,3.0,10.0,21.3832
+baseline,mobilenet_v2,full picture,split_manifest_v2,"development, held-out fold",s2_f2,0.9172,0.9016,0.9327,0.9839,0.705,8.0,15.0,32.3518
+baseline,mobilenet_v2,full picture,split_manifest_v2,"development, held-out fold",s2_f3,0.9095,0.9344,0.8846,0.9655,0.165,2.0,9.0,19.505
+baseline,mobilenet_v2,full picture,split_manifest_v2,"development, held-out fold",s2_f4,0.9571,0.9333,0.9808,0.9869,0.37,3.0,10.0,21.3869
+baseline,efficientnet_b0,full picture,split_manifest_v2,"development, held-out fold",s0_f0,0.9293,0.9836,0.875,0.9901,0.175,10.0,17.0,84.4296
+baseline,efficientnet_b0,full picture,split_manifest_v2,"development, held-out fold",s0_f1,0.9304,0.9667,0.8942,0.9766,0.34,9.0,16.0,45.5444
+baseline,efficientnet_b0,full picture,split_manifest_v2,"development, held-out fold",s0_f2,0.9384,0.9344,0.9423,0.9872,0.35,5.0,12.0,33.0088
+baseline,efficientnet_b0,full picture,split_manifest_v2,"development, held-out fold",s0_f3,0.9056,0.8689,0.9423,0.9796,0.45,4.0,11.0,30.4648
+baseline,efficientnet_b0,full picture,split_manifest_v2,"development, held-out fold",s0_f4,0.8614,0.9344,0.7885,0.9524,0.31,4.0,11.0,30.3248
+baseline,efficientnet_b0,full picture,split_manifest_v2,"development, held-out fold",s1_f0,0.8878,0.8525,0.9231,0.9682,0.62,4.0,11.0,35.8646
+baseline,efficientnet_b0,full picture,split_manifest_v2,"development, held-out fold",s1_f1,0.8872,0.8033,0.9712,0.9587,0.74,20.0,27.0,75.4651
+baseline,efficientnet_b0,full picture,split_manifest_v2,"development, held-out fold",s1_f2,0.9099,0.9833,0.8365,0.9835,0.23,5.0,12.0,33.5415
+baseline,efficientnet_b0,full picture,split_manifest_v2,"development, held-out fold",s1_f3,0.9302,0.918,0.9423,0.9901,0.565,7.0,14.0,39.0994
+baseline,efficientnet_b0,full picture,split_manifest_v2,"development, held-out fold",s1_f4,0.9101,0.9836,0.8365,0.9872,0.22,4.0,11.0,30.5335
+baseline,efficientnet_b0,full picture,split_manifest_v2,"development, held-out fold",s2_f0,0.9076,0.9016,0.9135,0.9771,0.325,16.0,23.0,63.8763
+baseline,efficientnet_b0,full picture,split_manifest_v2,"development, held-out fold",s2_f1,0.9172,0.9016,0.9327,0.9705,0.435,6.0,13.0,36.274
+baseline,efficientnet_b0,full picture,split_manifest_v2,"development, held-out fold",s2_f2,0.9596,0.9672,0.9519,0.9957,0.615,19.0,26.0,77.8959
+baseline,efficientnet_b0,full picture,split_manifest_v2,"development, held-out fold",s2_f3,0.9177,0.9508,0.8846,0.9733,0.15,8.0,15.0,44.4731
+baseline,efficientnet_b0,full picture,split_manifest_v2,"development, held-out fold",s2_f4,0.9545,0.9667,0.9423,0.9808,0.265,7.0,14.0,39.091
+baseline,convnext_tiny,full picture,split_manifest_v2,"development, held-out fold",s0_f0,0.9157,0.918,0.9135,0.9806,0.32,1.0,8.0,71.3797
+baseline,convnext_tiny,full picture,split_manifest_v2,"development, held-out fold",s0_f1,0.9449,0.9667,0.9231,0.9938,0.585,4.0,11.0,52.5024
+baseline,convnext_tiny,full picture,split_manifest_v2,"development, held-out fold",s0_f2,0.9273,0.9508,0.9038,0.9833,0.51,2.0,9.0,38.9943
+baseline,convnext_tiny,full picture,split_manifest_v2,"development, held-out fold",s0_f3,0.9177,0.9508,0.8846,0.9839,0.07,4.0,11.0,45.3376
+baseline,convnext_tiny,full picture,split_manifest_v2,"development, held-out fold",s0_f4,0.8999,0.9344,0.8654,0.9614,0.345,3.0,10.0,48.9238
+baseline,convnext_tiny,full picture,split_manifest_v2,"development, held-out fold",s1_f0,0.8892,0.8361,0.9423,0.9495,0.67,1.0,8.0,40.5793
+baseline,convnext_tiny,full picture,split_manifest_v2,"development, held-out fold",s1_f1,0.9002,0.8197,0.9808,0.9844,0.88,7.0,14.0,58.0817
+baseline,convnext_tiny,full picture,split_manifest_v2,"development, held-out fold",s1_f2,0.9304,0.9667,0.8942,0.9854,0.095,3.0,10.0,42.8431
+baseline,convnext_tiny,full picture,split_manifest_v2,"development, held-out fold",s1_f3,0.9254,0.918,0.9327,0.9875,0.575,3.0,10.0,47.4907
+baseline,convnext_tiny,full picture,split_manifest_v2,"development, held-out fold",s1_f4,0.9432,0.9344,0.9519,0.9857,0.355,9.0,16.0,64.3258
+baseline,convnext_tiny,full picture,split_manifest_v2,"development, held-out fold",s2_f0,0.9109,0.918,0.9038,0.9765,0.69,2.0,9.0,38.1891
+baseline,convnext_tiny,full picture,split_manifest_v2,"development, held-out fold",s2_f1,0.9262,0.8525,1.0,0.9816,0.66,3.0,10.0,45.6497
+baseline,convnext_tiny,full picture,split_manifest_v2,"development, held-out fold",s2_f2,0.9466,0.9508,0.9423,0.9877,0.36,15.0,22.0,93.8577
+baseline,convnext_tiny,full picture,split_manifest_v2,"development, held-out fold",s2_f3,0.8753,0.8852,0.8654,0.9609,0.475,1.0,8.0,33.9616
+baseline,convnext_tiny,full picture,split_manifest_v2,"development, held-out fold",s2_f4,0.9545,0.9667,0.9423,0.9934,0.19,5.0,12.0,56.2536
+baseline,vit_b_16,full picture,split_manifest_v2,"development, held-out fold",s0_f0,0.9245,0.9836,0.8654,0.989,0.205,2.0,9.0,79.788
+baseline,vit_b_16,full picture,split_manifest_v2,"development, held-out fold",s0_f1,0.8894,1.0,0.7788,0.984,0.235,2.0,9.0,80.2467
+baseline,vit_b_16,full picture,split_manifest_v2,"development, held-out fold",s0_f2,0.9446,0.918,0.9712,0.9726,0.83,8.0,15.0,131.7594
+baseline,vit_b_16,full picture,split_manifest_v2,"development, held-out fold",s0_f3,0.9101,0.9836,0.8365,0.9653,0.11,2.0,9.0,87.5743
+baseline,vit_b_16,full picture,split_manifest_v2,"development, held-out fold",s0_f4,0.8744,0.9508,0.7981,0.9503,0.11,2.0,9.0,85.7718
+baseline,vit_b_16,full picture,split_manifest_v2,"development, held-out fold",s1_f0,0.8448,0.7377,0.9519,0.9426,0.465,1.0,8.0,70.0918
+baseline,vit_b_16,full picture,split_manifest_v2,"development, held-out fold",s1_f1,0.8878,0.8525,0.9231,0.9698,0.45,4.0,11.0,99.5455
+baseline,vit_b_16,full picture,split_manifest_v2,"development, held-out fold",s1_f2,0.9247,0.9167,0.9327,0.9848,0.58,3.0,10.0,89.9206
+baseline,vit_b_16,full picture,split_manifest_v2,"development, held-out fold",s1_f3,0.9279,1.0,0.8558,0.988,0.35,2.0,9.0,80.4485
+baseline,vit_b_16,full picture,split_manifest_v2,"development, held-out fold",s1_f4,0.9138,0.8852,0.9423,0.9778,0.555,6.0,13.0,122.6332
+baseline,vit_b_16,full picture,split_manifest_v2,"development, held-out fold",s2_f0,0.9163,0.9672,0.8654,0.9754,0.42,9.0,16.0,145.682
+baseline,vit_b_16,full picture,split_manifest_v2,"development, held-out fold",s2_f1,0.881,0.8197,0.9423,0.9696,0.76,2.0,9.0,79.1321
+baseline,vit_b_16,full picture,split_manifest_v2,"development, held-out fold",s2_f2,0.9302,0.918,0.9423,0.9866,0.52,4.0,11.0,97.603
+baseline,vit_b_16,full picture,split_manifest_v2,"development, held-out fold",s2_f3,0.9177,0.9508,0.8846,0.9734,0.31,8.0,15.0,131.0856
+baseline,vit_b_16,full picture,split_manifest_v2,"development, held-out fold",s2_f4,0.9321,0.8833,0.9808,0.9838,0.5,4.0,11.0,97.0093
+baseline,yolo11n_cls,full picture,split_manifest_v2,"development, held-out fold",s0_f0,0.9268,0.9016,0.9519,0.9855,0.485,5.0,12.0,24.7112
+baseline,yolo11n_cls,full picture,split_manifest_v2,"development, held-out fold",s0_f1,0.9112,0.9667,0.8558,0.9875,0.295,5.0,12.0,20.2722
+baseline,yolo11n_cls,full picture,split_manifest_v2,"development, held-out fold",s0_f2,0.9095,0.9344,0.8846,0.9667,0.57,4.0,11.0,13.4494
+baseline,yolo11n_cls,full picture,split_manifest_v2,"development, held-out fold",s0_f3,0.9027,0.9016,0.9038,0.9609,0.27,4.0,11.0,12.4876
+baseline,yolo11n_cls,full picture,split_manifest_v2,"development, held-out fold",s0_f4,0.8623,0.8689,0.8558,0.9535,0.43,5.0,12.0,14.1557
+baseline,yolo11n_cls,full picture,split_manifest_v2,"development, held-out fold",s1_f0,0.8849,0.8852,0.8846,0.9683,0.54,2.0,9.0,10.3501
+baseline,yolo11n_cls,full picture,split_manifest_v2,"development, held-out fold",s1_f1,0.8632,0.8033,0.9231,0.9653,0.4,4.0,11.0,10.7878
+baseline,yolo11n_cls,full picture,split_manifest_v2,"development, held-out fold",s1_f2,0.9077,0.95,0.8654,0.9611,0.475,2.0,9.0,9.3888
+baseline,yolo11n_cls,full picture,split_manifest_v2,"development, held-out fold",s1_f3,0.8965,0.918,0.875,0.9743,0.48,3.0,10.0,9.8396
+baseline,yolo11n_cls,full picture,split_manifest_v2,"development, held-out fold",s1_f4,0.9138,0.8852,0.9423,0.9803,0.715,11.0,18.0,17.9836
+baseline,yolo11n_cls,full picture,split_manifest_v2,"development, held-out fold",s2_f0,0.8651,0.8361,0.8942,0.9637,0.505,11.0,18.0,18.0573
+baseline,yolo11n_cls,full picture,split_manifest_v2,"development, held-out fold",s2_f1,0.8883,0.9016,0.875,0.9678,0.19,11.0,18.0,17.1724
+baseline,yolo11n_cls,full picture,split_manifest_v2,"development, held-out fold",s2_f2,0.9273,0.9508,0.9038,0.9778,0.34,14.0,21.0,20.7581
+baseline,yolo11n_cls,full picture,split_manifest_v2,"development, held-out fold",s2_f3,0.8897,0.8852,0.8942,0.9576,0.575,8.0,15.0,14.3741
+baseline,yolo11n_cls,full picture,split_manifest_v2,"development, held-out fold",s2_f4,0.9282,0.9333,0.9231,0.9724,0.32,22.0,29.0,27.3265
+background test,densenet121_background_only,background_only,split_manifest_v2,"development, held-out fold",s0_f0,0.814,0.7049,0.9231,0.9196,0.62,4.0,11.0,45.3384
+background test,densenet121_background_only,background_only,split_manifest_v2,"development, held-out fold",s0_f1,0.8513,0.9333,0.7692,0.9249,0.31,4.0,11.0,45.4852
+background test,densenet121_background_only,background_only,split_manifest_v2,"development, held-out fold",s0_f2,0.8369,0.8852,0.7885,0.9127,0.375,7.0,14.0,57.4884
+background test,densenet121_background_only,background_only,split_manifest_v2,"development, held-out fold",s0_f3,0.8465,0.8852,0.8077,0.9385,0.35,4.0,11.0,44.4003
+background test,densenet121_background_only,background_only,split_manifest_v2,"development, held-out fold",s0_f4,0.7455,0.8852,0.6058,0.8151,0.355,2.0,9.0,40.7082
+background test,densenet121_background_only,background_only,split_manifest_v2,"development, held-out fold",s1_f0,0.788,0.6721,0.9038,0.9023,0.61,2.0,9.0,37.6017
+background test,densenet121_background_only,background_only,split_manifest_v2,"development, held-out fold",s1_f1,0.8281,0.8197,0.8365,0.9102,0.265,4.0,11.0,54.9539
+background test,densenet121_background_only,background_only,split_manifest_v2,"development, held-out fold",s1_f2,0.8468,0.8667,0.8269,0.9136,0.49,3.0,10.0,50.9266
+background test,densenet121_background_only,background_only,split_manifest_v2,"development, held-out fold",s1_f3,0.8219,0.8361,0.8077,0.8996,0.41,4.0,11.0,46.7782
+background test,densenet121_background_only,background_only,split_manifest_v2,"development, held-out fold",s1_f4,0.8238,0.8689,0.7788,0.9177,0.565,7.0,14.0,62.3998
+background test,densenet121_background_only,background_only,split_manifest_v2,"development, held-out fold",s2_f0,0.8521,0.8197,0.8846,0.9002,0.61,6.0,13.0,53.4868
+background test,densenet121_background_only,background_only,split_manifest_v2,"development, held-out fold",s2_f1,0.7967,0.7377,0.8558,0.8846,0.475,2.0,9.0,38.2521
+background test,densenet121_background_only,background_only,split_manifest_v2,"development, held-out fold",s2_f2,0.8233,0.8197,0.8269,0.9113,0.46,6.0,13.0,54.9952
+background test,densenet121_background_only,background_only,split_manifest_v2,"development, held-out fold",s2_f3,0.8521,0.8197,0.8846,0.927,0.465,3.0,10.0,42.3738
+background test,densenet121_background_only,background_only,split_manifest_v2,"development, held-out fold",s2_f4,0.8189,0.9167,0.7212,0.9091,0.35,4.0,11.0,45.9545
+background test,densenet121_cow_only,cow_only,split_manifest_v2,"development, held-out fold",s0_f0,0.9446,0.918,0.9712,0.9748,0.525,4.0,11.0,47.6761
+background test,densenet121_cow_only,cow_only,split_manifest_v2,"development, held-out fold",s0_f1,0.9224,0.8833,0.9615,0.9897,0.755,3.0,10.0,48.074
+background test,densenet121_cow_only,cow_only,split_manifest_v2,"development, held-out fold",s0_f2,0.9095,0.9344,0.8846,0.9771,0.205,4.0,11.0,54.7182
+background test,densenet121_cow_only,cow_only,split_manifest_v2,"development, held-out fold",s0_f3,0.9019,0.9672,0.8365,0.9811,0.235,3.0,10.0,49.0777
+background test,densenet121_cow_only,cow_only,split_manifest_v2,"development, held-out fold",s0_f4,0.8835,0.9016,0.8654,0.9614,0.56,3.0,10.0,45.3809
+background test,densenet121_cow_only,cow_only,split_manifest_v2,"development, held-out fold",s1_f0,0.9166,0.8525,0.9808,0.9796,0.715,4.0,11.0,48.4431
+background test,densenet121_cow_only,cow_only,split_manifest_v2,"development, held-out fold",s1_f1,0.9316,0.9016,0.9615,0.9801,0.405,3.0,10.0,43.4809
+background test,densenet121_cow_only,cow_only,split_manifest_v2,"development, held-out fold",s1_f2,0.892,0.9667,0.8173,0.9745,0.305,2.0,9.0,40.6492
+background test,densenet121_cow_only,cow_only,split_manifest_v2,"development, held-out fold",s1_f3,0.9143,0.9344,0.8942,0.9816,0.305,3.0,10.0,44.7457
+background test,densenet121_cow_only,cow_only,split_manifest_v2,"development, held-out fold",s1_f4,0.9211,0.9672,0.875,0.9869,0.415,3.0,10.0,44.2556
+background test,densenet121_cow_only,cow_only,split_manifest_v2,"development, held-out fold",s2_f0,0.9273,0.9508,0.9038,0.9836,0.49,8.0,15.0,72.0245
+background test,densenet121_cow_only,cow_only,split_manifest_v2,"development, held-out fold",s2_f1,0.9124,0.9016,0.9231,0.9651,0.555,3.0,10.0,45.0726
+background test,densenet121_cow_only,cow_only,split_manifest_v2,"development, held-out fold",s2_f2,0.9596,0.9672,0.9519,0.989,0.77,8.0,15.0,75.3347
+background test,densenet121_cow_only,cow_only,split_manifest_v2,"development, held-out fold",s2_f3,0.827,0.7213,0.9327,0.9444,0.695,2.0,9.0,58.4453
+background test,densenet121_cow_only,cow_only,split_manifest_v2,"development, held-out fold",s2_f4,0.9404,0.9,0.9808,0.9856,0.34,22.0,29.0,160.2934

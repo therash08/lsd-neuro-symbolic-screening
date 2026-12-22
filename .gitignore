@@ -1,5 +1,3 @@
-cat >> .gitignore <<'EOF'
-
 # Python environment
 .venv/
 .venv-*/
@@ -21,7 +19,6 @@ __pycache__/
 
 # Private files
 .env
-EOF
 
 .venv/
 __pycache__/
@@ -30,3 +27,15 @@ __pycache__/
 
 healthy/
 lumpy/
+
+# Not for the public repo
+private/
+02_Audit/vet_review/phase01_vet_sample_v2/
+02_Audit/author_review/**/*.png
+02_Audit/author_review/**/*.jpg
+03_Splits/**/*.png
+03_Splits/**/*.jpg
+*.docx
+*.xlsx
+*.zip
+*.tmp

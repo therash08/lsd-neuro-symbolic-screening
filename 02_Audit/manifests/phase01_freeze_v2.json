@@ -1,0 +1,130 @@
+{
+  "phase": "01_data_preparation",
+  "version": "v2",
+  "date": "2026-12-22",
+  "status": "closed",
+  "files": {
+    "02_Audit/review_sheets/phase01_final_quality_2103_v2.csv": "456e0df7f4a31f657cdb6d6bc6bc9d8b8647cc02ad2b30fd2636ecfc86cfbd10",
+    "02_Audit/review_sheets/phase01_final_quality_2103_v3.csv": "652d74d6741ec819c5ff2721a1dc192493417ee05b6e64bebe49cc380ee07e87",
+    "02_Audit/dup_audit/phase01_links_v1.csv": "7cd647baa751cd2e5123e548f0ccbea43455579e9bcafa8ac136d18269fae41b",
+    "02_Audit/manifests/phase01_clean_manifest_v2.csv": "9ef6c27c8fcfa85a897fcb5f097fe442154e74d962dda4708500afb2ead4d130",
+    "02_Audit/manifests/phase01_clean_manifest_v3.csv": "3b3865d2415de6a3ac7b328da1749601447b226753d55d7c958792c50e26da3e",
+    "02_Audit/manifests/phase01_image_integrity.csv": "148d1a39fdd35fa6d2e6ab8cb05c346842c072718f79ef7c557595da1a77d4fd",
+    "02_Audit/vet_review/phase01_vet_sample_v2/phase01_vet_review_results_v1.csv": "fb993851a3e977af1f1dc2918b4320f93748d9df9dbeeea1f3c51f629ac67998",
+    "02_Audit/vet_review/phase01_vet_sample_v2/phase01_vet_review_import_v1.json": "537e35240b3c1141bba9b30769c1fd4f9e971f41ef953df091c790378e889919",
+    "02_Audit/author_review/phase01_quality_agreement_v1/agreement_disagreements_v1.csv": "bb724fb276420fd29be438b15cdb2b1a00e7ac9dfe5901cb3e62fc8fcdf9f876",
+    "02_Audit/author_review/phase01_quality_agreement_v1/agreement_summary_v1.json": "24a4593fdbed910ae4189f01548250dd2f9c52c9bc9976173a56efeaf77bed4d",
+    "02_Audit/author_review/phase01_quality_agreement_v1/adjudication_final_v1.csv": "a1a094e3cca5dd8e8855f0b0edb94677fc25fb86e218ad3a8966918d3c87b7e5",
+    "02_Audit/author_review/phase01_quality_agreement_v1/adjudication_summary_v1.json": "d323a519c327955306291f9a0accd6c967522b7f2a1fe148670c15e83fba82bb"
+  },
+  "counts": {
+    "dataset_images": 2103,
+    "decisions": {
+      "provisional_retain": 1031,
+      "proposed_exclude_primary": 792,
+      "proposed_exclude_duplicate": 280
+    },
+    "primary_by_class": {
+      "Healthy": 650,
+      "LSD": 381
+    },
+    "primary_total": 1031,
+    "primary_families": 1009,
+    "cross_class_families": [],
+    "size_only_balanced_accuracy": 0.856
+  },
+  "changes_v3": {
+    "V0993": {
+      "decision": "provisional_retain",
+      "reason": "adjudication_v1_not_muzzle_only",
+      "basis": "author_adjudication_v1"
+    },
+    "V1667": {
+      "decision": "provisional_retain",
+      "reason": "adjudication_v1_not_muzzle_only",
+      "basis": "author_adjudication_v1"
+    },
+    "V0462": {
+      "decision": "provisional_retain",
+      "reason": "vet_confirmed_cattle",
+      "basis": "veterinary_review_v1"
+    },
+    "V0854": {
+      "decision": "provisional_retain",
+      "reason": "vet_confirmed_cattle",
+      "basis": "veterinary_review_v1"
+    },
+    "V0948": {
+      "decision": "provisional_retain",
+      "reason": "vet_confirmed_cattle",
+      "basis": "veterinary_review_v1"
+    },
+    "V0417": {
+      "decision": "proposed_exclude_primary",
+      "reason": "cross_class_family_quarantine",
+      "basis": "veterinary_review_v1"
+    },
+    "G123-1": {
+      "decision": "proposed_exclude_primary",
+      "reason": "cross_class_family_quarantine",
+      "basis": "veterinary_review_v1"
+    }
+  },
+  "supervisor_decisions": {
+    "species_cases_to_primary": true,
+    "quarantine_F0193": true
+  },
+  "quality_agreement": {
+    "n": 200,
+    "agreement": 0.785,
+    "kappa": 0.57,
+    "kappa_ci95": [
+      0.45,
+      0.68
+    ],
+    "by_class": {
+      "Healthy": {
+        "n": 125,
+        "agreement": 0.76,
+        "kappa": 0.517
+      },
+      "LSD": {
+        "n": 75,
+        "agreement": 0.827,
+        "kappa": 0.642
+      }
+    },
+    "disagreements": 43,
+    "decisions_changed": 0,
+    "note": "Author second-rater on quality rules only; not a veterinary review.",
+    "rater_influenced_ids": [
+      "A001"
+    ],
+    "influence_note": "For A001 the muzzle rule was applied by Claude in chat before the rater answered."
+  },
+  "vet_random_sample": {
+    "lsd_signs_by_class": {
+      "Healthy": {
+        "LSD_COMPATIBLE": 0,
+        "NO_VISIBLE_LSD_SIGNS": 88,
+        "UNCERTAIN": 2
+      },
+      "LSD": {
+        "LSD_COMPATIBLE": 53,
+        "NO_VISIBLE_LSD_SIGNS": 16,
+        "UNCERTAIN": 21
+      }
+    },
+    "assessability_by_class": {
+      "Healthy": {
+        "ASSESSABLE": 50,
+        "LIMITED": 40
+      },
+      "LSD": {
+        "ASSESSABLE": 68,
+        "LIMITED": 22
+      }
+    }
+  },
+  "notes": "Class labels are the original folder labels, unchanged. LSD-labelled images without visible signs are kept and flagged through the vet_* columns, not relabelled."
+}

@@ -1,0 +1,21 @@
+﻿pictures,view,value,ci_low,ci_high
+full_picture,all_images,0.9159,0.8999,0.931
+full_picture,size_matched,0.8643,0.8284,0.898
+full_picture,misleading_background,0.7292,0.6582,0.7989
+full_picture,healthy_640_right,0.7941,0.6667,0.8986
+full_picture,lsd_other_size_right,0.8256,0.7511,0.8922
+cattle_only,all_images,0.9136,0.897,0.9298
+cattle_only,size_matched,0.8548,0.8198,0.8869
+cattle_only,misleading_background,0.7247,0.6511,0.7973
+cattle_only,healthy_640_right,0.7647,0.6444,0.8667
+cattle_only,lsd_other_size_right,0.8062,0.73,0.875
+background_only,all_images,0.8229,0.7999,0.8448
+background_only,size_matched,0.7791,0.7369,0.8173
+background_only,misleading_background,0.1407,0.1128,0.1704
+background_only,healthy_640_right,0.6961,0.5517,0.8222
+background_only,lsd_other_size_right,0.7713,0.6984,0.8413
+cattle_only minus full_picture,all_images,-0.0023,-0.0144,0.0091
+cattle_only minus full_picture,size_matched,-0.0095,-0.0334,0.0131
+cattle_only minus full_picture,misleading_background,-0.0045,-0.0499,0.0388
+cattle_only minus full_picture,healthy_640_right,-0.0294,-0.101,0.0455
+cattle_only minus full_picture,lsd_other_size_right,-0.0194,-0.0683,0.0218

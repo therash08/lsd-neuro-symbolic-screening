@@ -1,0 +1,11 @@
+AUTHOR QUALITY RATING (200 images) — image quality and content only, NOT disease.
+
+my_decision: KEEP or EXCLUDE
+EXCLUDE if: prominent or repeated stock watermark / large overlay; text graphic, label text, infographic,
+advert; collage or multiple panels; illustration, painting or cutout; muzzle- or mouth-only close-up;
+distant, crowded or very small subject; no assessable head-neck or trunk skin (udder, leg, lesion
+close-up, bars in front); severe blur, exposure or colour problem, grayscale; human-dominant scene;
+not cattle (e.g. water buffalo).
+KEEP if: head-neck or trunk skin is clearly visible, even with a small logo, footer strip, colour cast
+or rotation.
+my_reason: a few words when you choose EXCLUDE. Do not open the private key before you finish.

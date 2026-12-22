@@ -19,3 +19,17 @@ Status: **Decided** (agreed by you/supervisor), **Proposed** (suggested, not yet
 
 | D16 | 2026-12-06 | Raw_Images copy skipped; 01_Dataset/Extracted/healthy and /lumpy are the read-only raw images | Avoid two copies of the same files | Phase 01 | Decided |
 | D17 | 2026-12-06 | Class-dependent resolution found: Healthy median 300×300 px (14.8 KB) vs LSD 640×640 px (50.3 KB). Test with a metadata-only classifier in E0; decide on resolution harmonisation after that | Shortcut risk | Cell 7 output | Pending |
+
+| # | Date | Decision | Reason | Evidence / source | Status |
+| --- | --- | --- | --- | --- | --- |
+| D18 | 2026-12-22 | Primary set is 1,031 images (650 Healthy, 381 LSD): V0417 and G123-1 quarantined; V0462, V0854, V0948, V0993 and V1667 added | Vet review and rating adjudication | `phase01_freeze_v2.json` | Proposed (supervisor consent pending) |
+| D19 | 2026-12-22 | Split v2 replaces split v1 (v1 is kept, not used) | 31 photo pairs show the same animal or scene, or could not be ruled out; 10 of them crossed test and development. All images, including test, were viewed before any training, only for this check. The author confirmed the 31 pairs the same day, after the file was written | `same_animal_links_v1.csv`, `split_freeze_v2.json` | Decided |
+| D20 | 2026-12-22 | V1026 keeps its LSD label and stays in development; it will be left out in a sensitivity analysis | The file name mentions FMD; the vet marked the LSD signs as uncertain (muddy animal) | Vet review, S185 | Proposed |
+| D21 | 2026-12-22 | Answers D17: every image is resized to a 224 px long side with grey padding | Size and file data alone gave 0.831 balanced accuracy; shape and sharpness after resizing give 0.604 | `e0_metadata_summary_v1.json`, `e0_after_resize_v1.json` | Decided |
+| D22 | 2026-12-22 | One setting for all eight models: at most 30 epochs, early stopping after 7, batch 32, AdamW, learning rate 1e-4, weight decay 0.01 | Fair comparison; fixed before the 15-run training | `EXPERIMENT_LOG.csv` | Decided |
+| D23 | 2026-12-23 | Baseline result: no model is called the best | Means from 0.898 to 0.920; no difference stays significant after Holm correction | `baseline_comparison_v1.csv` | Decided |
+| D24 | 2026-12-23 | Size-matched balanced accuracy is reported next to the overall value for every model | All 300x300 images are Healthy; the mean of the eight models falls from 0.910 to 0.848 | `baseline_size_matched_v1.csv` | Proposed |
+| D25 | 2026-12-23 | DenseNet121 is the main image model (ConvNeXt-Tiny was suggested first) | Highest size-matched value (0.864; ConvNeXt-Tiny 0.835). Changed after seeing development results; the gaps are small and not proven; test images were not used | `baseline_size_matched_v1.csv` | Decided |
+| D26 | 2026-12-23 | Full pictures stay the input; cattle-only pictures are an extra check | Rule fixed before the comparison. Size-matched 0.864 (full) and 0.855 (cattle only); the background alone gives 0.823 | `background_test_v1.csv` | Decided |
+| D27 | 2026-12-23 | No temperature scaling for DenseNet121 (gate G1) | Calibration error 0.023 (0.017 to 0.038); temperature improved only 2 to 3 of 5 folds per seed | `calibration_densenet121_v1.csv`, notebook output | Decided |
+| D28 | 2026-12-23 | How to treat the 16 LSD images where the vet saw no LSD signs | PROTOCOL.md says quarantine; the other option is to keep them and add a sensitivity analysis | `phase01_vet_review_results_v1.csv` | Pending (supervisor) |

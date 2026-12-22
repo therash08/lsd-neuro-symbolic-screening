@@ -1,0 +1,24 @@
+{
+  "phase": "02_split",
+  "version": "v1",
+  "date": "2026-12-22",
+  "status": "test fold locked",
+  "method": "StratifiedGroupKFold(n_splits=5, shuffle=True); test = fold 0, seed 42; dev seeds [0, 1, 2]; inner validation = fold 0 of 7, seed 100*s+f; rows sorted by image_id",
+  "sklearn": "1.9.1",
+  "manifest_v3_sha256": "3b3865d2415de6a3ac7b328da1749601447b226753d55d7c958792c50e26da3e",
+  "split_manifest_sha256": "50e02421cae5b7deb2980493c4a4557316a0054856081cf9e81de66b77b51653",
+  "test_ids_sha256": "606c99c88b5fd84a5b1f0d58f1083fe206ae47a563dea013c1d0b1830258e765",
+  "counts": {
+    "dev": {
+      "Healthy": 520,
+      "LSD": 304
+    },
+    "test": {
+      "Healthy": 130,
+      "LSD": 77
+    }
+  },
+  "max_class_share_difference_points": 0.78,
+  "gate_G1": "passed",
+  "rule": "Test images are used once, in Phase 6, after every model, rule and threshold is frozen."
+}

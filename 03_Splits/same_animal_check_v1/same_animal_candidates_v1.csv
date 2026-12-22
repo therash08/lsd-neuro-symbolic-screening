@@ -1,0 +1,58 @@
+﻿pair,id_a,id_b,why,set_a,set_b,crosses
+P01,G114-3,V0060,17 s apart,dev,test,TEST-DEV
+P02,V1555,V1865,17 s apart,test,dev,TEST-DEV
+P03,G100-2,G125-1,33 s apart,test,dev,TEST-DEV
+P04,V0186,V1656,36 s apart,test,dev,TEST-DEV
+P05,V0277,V1524,39 s apart,test,dev,TEST-DEV
+P06,V0277,V1656,50 s apart,test,dev,TEST-DEV
+P07,V0186,V1524,53 s apart,test,dev,TEST-DEV
+P08,G067-1,V0060,59 s apart,dev,test,TEST-DEV
+P09,V0060,V0547,59 s apart,test,dev,TEST-DEV
+P10,G048-1,V1696,next WhatsApp number,dev,test,TEST-DEV
+P11,G048-1,G135-2,next WhatsApp number,dev,test,TEST-DEV
+P12,G090-1,V0832,next WhatsApp number,test,dev,TEST-DEV
+P13,V0051,V0063,next WhatsApp number,test,dev,TEST-DEV
+P14,V0255,V0469,next WhatsApp number,test,dev,TEST-DEV
+P15,V0324,V0459,next WhatsApp number,dev,test,TEST-DEV
+P16,V0999,V1201,next WhatsApp number,test,dev,TEST-DEV
+P17,V1096,V1970,next WhatsApp number,test,dev,TEST-DEV
+P18,G010-1,G071-1,same source name,dev,test,TEST-DEV
+P19,G071-1,V1337,same source name,test,dev,TEST-DEV
+P20,G130-2,V1744,same source name,dev,test,TEST-DEV
+P21,V0587,V1147,same source name,test,dev,TEST-DEV
+P22,V1381,V1723,same source name,test,dev,TEST-DEV
+P23,V1299,V1424,similar hash,dev,test,TEST-DEV
+P24,V0186,V0277,14 s apart,test,test,same set
+P25,G009-1,G143-3,19 s apart,dev,dev,same set
+P26,G067-1,G114-3,42 s apart,dev,dev,same set
+P27,G132-1,G143-3,43 s apart,dev,dev,same set
+P28,G114-3,V0635,51 s apart,dev,dev,same set
+P29,G009-1,V1356,54 s apart,dev,dev,same set
+P30,G063-2,V0136,58 s apart,dev,dev,same set
+P31,V1592,V1615,7 s apart,dev,dev,same set
+P32,G063-2,V0579,8 s apart,dev,dev,same set
+P33,G005-2,V1154,next WhatsApp number,dev,dev,same set
+P34,G015-1,V0324,next WhatsApp number,dev,dev,same set
+P35,G049-1,V0669,next WhatsApp number,dev,dev,same set
+P36,G049-1,G129-1,next WhatsApp number,dev,dev,same set
+P37,G062-1,V0469,next WhatsApp number,dev,dev,same set
+P38,G070-2,V1095,next WhatsApp number,dev,dev,same set
+P39,G079-1,G104-2,next WhatsApp number,dev,dev,same set
+P40,G079-1,V0849,next WhatsApp number,dev,dev,same set
+P41,G096-2,V0857,next WhatsApp number,dev,dev,same set
+P42,G096-2,V1154,next WhatsApp number,dev,dev,same set
+P43,G104-2,G122-2,next WhatsApp number,dev,dev,same set
+P44,G110-1,V1378,next WhatsApp number,dev,dev,same set
+P45,G117-2,V1978,next WhatsApp number,dev,dev,same set
+P46,G122-2,V1378,next WhatsApp number,dev,dev,same set
+P47,V0025,V1119,next WhatsApp number,dev,dev,same set
+P48,V0025,V1896,next WhatsApp number,dev,dev,same set
+P49,V0046,V1483,next WhatsApp number,test,test,same set
+P50,V0506,V1791,next WhatsApp number,dev,dev,same set
+P51,V0931,V1140,next WhatsApp number,dev,dev,same set
+P52,G010-1,V1337,same source name,dev,dev,same set
+P53,G050-2,V0998,same source name,dev,dev,same set
+P54,G058-1,V0245,same source name,dev,dev,same set
+P55,G106-1,V0476,same source name,test,test,same set
+P56,V0785,V1275,same source name,dev,dev,same set
+P57,V0928,V1248,similar hash,dev,dev,same set

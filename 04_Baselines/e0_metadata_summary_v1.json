@@ -1,0 +1,419 @@
+{
+  "experiment": "E0_metadata_only",
+  "version": "v1",
+  "date": "2026-12-22",
+  "decision": "D17 (size shortcut)",
+  "split_manifest_sha256": "94ec797cfb3b6efd20599069549c29a6d3ebc84bb28e2b76f8eaa7e4e2cbfa19",
+  "features": [
+    "width",
+    "height",
+    "aspect",
+    "log_bytes",
+    "bytes_per_pixel"
+  ],
+  "test_images_used": 0,
+  "floor_model": "size_only_forest",
+  "mean": {
+    "size_only_forest": {
+      "balanced_accuracy": 0.8305,
+      "lsd_sensitivity": 0.8103,
+      "specificity": 0.8506,
+      "auroc": 0.9041
+    },
+    "metadata_logistic": {
+      "balanced_accuracy": 0.8183,
+      "lsd_sensitivity": 0.7642,
+      "specificity": 0.8724,
+      "auroc": 0.886
+    },
+    "metadata_forest": {
+      "balanced_accuracy": 0.827,
+      "lsd_sensitivity": 0.7841,
+      "specificity": 0.8699,
+      "auroc": 0.898
+    }
+  },
+  "sd": {
+    "size_only_forest": {
+      "balanced_accuracy": 0.0365,
+      "lsd_sensitivity": 0.0583,
+      "specificity": 0.0824,
+      "auroc": 0.0311
+    },
+    "metadata_logistic": {
+      "balanced_accuracy": 0.037,
+      "lsd_sensitivity": 0.0674,
+      "specificity": 0.109,
+      "auroc": 0.0267
+    },
+    "metadata_forest": {
+      "balanced_accuracy": 0.0368,
+      "lsd_sensitivity": 0.0662,
+      "specificity": 0.0652,
+      "auroc": 0.0284
+    }
+  },
+  "per_run": [
+    {
+      "model": "size_only_forest",
+      "run": "s0_f0",
+      "balanced_accuracy": 0.8281,
+      "lsd_sensitivity": 0.8197,
+      "specificity": 0.8365,
+      "auroc": 0.9023
+    },
+    {
+      "model": "size_only_forest",
+      "run": "s0_f1",
+      "balanced_accuracy": 0.8699,
+      "lsd_sensitivity": 0.8167,
+      "specificity": 0.9231,
+      "auroc": 0.94
+    },
+    {
+      "model": "size_only_forest",
+      "run": "s0_f2",
+      "balanced_accuracy": 0.7715,
+      "lsd_sensitivity": 0.918,
+      "specificity": 0.625,
+      "auroc": 0.9
+    },
+    {
+      "model": "size_only_forest",
+      "run": "s0_f3",
+      "balanced_accuracy": 0.8488,
+      "lsd_sensitivity": 0.8033,
+      "specificity": 0.8942,
+      "auroc": 0.8976
+    },
+    {
+      "model": "size_only_forest",
+      "run": "s0_f4",
+      "balanced_accuracy": 0.7846,
+      "lsd_sensitivity": 0.6557,
+      "specificity": 0.9135,
+      "auroc": 0.8674
+    },
+    {
+      "model": "size_only_forest",
+      "run": "s1_f0",
+      "balanced_accuracy": 0.8219,
+      "lsd_sensitivity": 0.8361,
+      "specificity": 0.8077,
+      "auroc": 0.8964
+    },
+    {
+      "model": "size_only_forest",
+      "run": "s1_f1",
+      "balanced_accuracy": 0.8516,
+      "lsd_sensitivity": 0.7705,
+      "specificity": 0.9327,
+      "auroc": 0.9391
+    },
+    {
+      "model": "size_only_forest",
+      "run": "s1_f2",
+      "balanced_accuracy": 0.7571,
+      "lsd_sensitivity": 0.7833,
+      "specificity": 0.7308,
+      "auroc": 0.8399
+    },
+    {
+      "model": "size_only_forest",
+      "run": "s1_f3",
+      "balanced_accuracy": 0.8589,
+      "lsd_sensitivity": 0.8525,
+      "specificity": 0.8654,
+      "auroc": 0.9381
+    },
+    {
+      "model": "size_only_forest",
+      "run": "s1_f4",
+      "balanced_accuracy": 0.855,
+      "lsd_sensitivity": 0.7869,
+      "specificity": 0.9231,
+      "auroc": 0.9131
+    },
+    {
+      "model": "size_only_forest",
+      "run": "s2_f0",
+      "balanced_accuracy": 0.8179,
+      "lsd_sensitivity": 0.7705,
+      "specificity": 0.8654,
+      "auroc": 0.8798
+    },
+    {
+      "model": "size_only_forest",
+      "run": "s2_f1",
+      "balanced_accuracy": 0.8445,
+      "lsd_sensitivity": 0.8525,
+      "specificity": 0.8365,
+      "auroc": 0.9423
+    },
+    {
+      "model": "size_only_forest",
+      "run": "s2_f2",
+      "balanced_accuracy": 0.8473,
+      "lsd_sensitivity": 0.8197,
+      "specificity": 0.875,
+      "auroc": 0.8851
+    },
+    {
+      "model": "size_only_forest",
+      "run": "s2_f3",
+      "balanced_accuracy": 0.8151,
+      "lsd_sensitivity": 0.8033,
+      "specificity": 0.8269,
+      "auroc": 0.8812
+    },
+    {
+      "model": "size_only_forest",
+      "run": "s2_f4",
+      "balanced_accuracy": 0.8853,
+      "lsd_sensitivity": 0.8667,
+      "specificity": 0.9038,
+      "auroc": 0.9392
+    },
+    {
+      "model": "metadata_logistic",
+      "run": "s0_f0",
+      "balanced_accuracy": 0.814,
+      "lsd_sensitivity": 0.7049,
+      "specificity": 0.9231,
+      "auroc": 0.8737
+    },
+    {
+      "model": "metadata_logistic",
+      "run": "s0_f1",
+      "balanced_accuracy": 0.8571,
+      "lsd_sensitivity": 0.7333,
+      "specificity": 0.9808,
+      "auroc": 0.9139
+    },
+    {
+      "model": "metadata_logistic",
+      "run": "s0_f2",
+      "balanced_accuracy": 0.8431,
+      "lsd_sensitivity": 0.8689,
+      "specificity": 0.8173,
+      "auroc": 0.8901
+    },
+    {
+      "model": "metadata_logistic",
+      "run": "s0_f3",
+      "balanced_accuracy": 0.7973,
+      "lsd_sensitivity": 0.7869,
+      "specificity": 0.8077,
+      "auroc": 0.8726
+    },
+    {
+      "model": "metadata_logistic",
+      "run": "s0_f4",
+      "balanced_accuracy": 0.7803,
+      "lsd_sensitivity": 0.7049,
+      "specificity": 0.8558,
+      "auroc": 0.8799
+    },
+    {
+      "model": "metadata_logistic",
+      "run": "s1_f0",
+      "balanced_accuracy": 0.7777,
+      "lsd_sensitivity": 0.9016,
+      "specificity": 0.6538,
+      "auroc": 0.8718
+    },
+    {
+      "model": "metadata_logistic",
+      "run": "s1_f1",
+      "balanced_accuracy": 0.842,
+      "lsd_sensitivity": 0.7705,
+      "specificity": 0.9135,
+      "auroc": 0.9158
+    },
+    {
+      "model": "metadata_logistic",
+      "run": "s1_f2",
+      "balanced_accuracy": 0.7801,
+      "lsd_sensitivity": 0.7333,
+      "specificity": 0.8269,
+      "auroc": 0.828
+    },
+    {
+      "model": "metadata_logistic",
+      "run": "s1_f3",
+      "balanced_accuracy": 0.8462,
+      "lsd_sensitivity": 0.7213,
+      "specificity": 0.9712,
+      "auroc": 0.9144
+    },
+    {
+      "model": "metadata_logistic",
+      "run": "s1_f4",
+      "balanced_accuracy": 0.8632,
+      "lsd_sensitivity": 0.8033,
+      "specificity": 0.9231,
+      "auroc": 0.8909
+    },
+    {
+      "model": "metadata_logistic",
+      "run": "s2_f0",
+      "balanced_accuracy": 0.7435,
+      "lsd_sensitivity": 0.8525,
+      "specificity": 0.6346,
+      "auroc": 0.8521
+    },
+    {
+      "model": "metadata_logistic",
+      "run": "s2_f1",
+      "balanced_accuracy": 0.8477,
+      "lsd_sensitivity": 0.7049,
+      "specificity": 0.9904,
+      "auroc": 0.9119
+    },
+    {
+      "model": "metadata_logistic",
+      "run": "s2_f2",
+      "balanced_accuracy": 0.8188,
+      "lsd_sensitivity": 0.7049,
+      "specificity": 0.9327,
+      "auroc": 0.8846
+    },
+    {
+      "model": "metadata_logistic",
+      "run": "s2_f3",
+      "balanced_accuracy": 0.801,
+      "lsd_sensitivity": 0.6885,
+      "specificity": 0.9135,
+      "auroc": 0.8671
+    },
+    {
+      "model": "metadata_logistic",
+      "run": "s2_f4",
+      "balanced_accuracy": 0.8628,
+      "lsd_sensitivity": 0.7833,
+      "specificity": 0.9423,
+      "auroc": 0.9232
+    },
+    {
+      "model": "metadata_forest",
+      "run": "s0_f0",
+      "balanced_accuracy": 0.829,
+      "lsd_sensitivity": 0.7541,
+      "specificity": 0.9038,
+      "auroc": 0.8971
+    },
+    {
+      "model": "metadata_forest",
+      "run": "s0_f1",
+      "balanced_accuracy": 0.8843,
+      "lsd_sensitivity": 0.8167,
+      "specificity": 0.9519,
+      "auroc": 0.9308
+    },
+    {
+      "model": "metadata_forest",
+      "run": "s0_f2",
+      "balanced_accuracy": 0.7834,
+      "lsd_sensitivity": 0.8361,
+      "specificity": 0.7308,
+      "auroc": 0.8669
+    },
+    {
+      "model": "metadata_forest",
+      "run": "s0_f3",
+      "balanced_accuracy": 0.7614,
+      "lsd_sensitivity": 0.5902,
+      "specificity": 0.9327,
+      "auroc": 0.9046
+    },
+    {
+      "model": "metadata_forest",
+      "run": "s0_f4",
+      "balanced_accuracy": 0.7948,
+      "lsd_sensitivity": 0.7049,
+      "specificity": 0.8846,
+      "auroc": 0.8955
+    },
+    {
+      "model": "metadata_forest",
+      "run": "s1_f0",
+      "balanced_accuracy": 0.8372,
+      "lsd_sensitivity": 0.7705,
+      "specificity": 0.9038,
+      "auroc": 0.8975
+    },
+    {
+      "model": "metadata_forest",
+      "run": "s1_f1",
+      "balanced_accuracy": 0.8584,
+      "lsd_sensitivity": 0.8033,
+      "specificity": 0.9135,
+      "auroc": 0.9306
+    },
+    {
+      "model": "metadata_forest",
+      "run": "s1_f2",
+      "balanced_accuracy": 0.7728,
+      "lsd_sensitivity": 0.7667,
+      "specificity": 0.7788,
+      "auroc": 0.84
+    },
+    {
+      "model": "metadata_forest",
+      "run": "s1_f3",
+      "balanced_accuracy": 0.8157,
+      "lsd_sensitivity": 0.8525,
+      "specificity": 0.7788,
+      "auroc": 0.9226
+    },
+    {
+      "model": "metadata_forest",
+      "run": "s1_f4",
+      "balanced_accuracy": 0.8555,
+      "lsd_sensitivity": 0.8361,
+      "specificity": 0.875,
+      "auroc": 0.9053
+    },
+    {
+      "model": "metadata_forest",
+      "run": "s2_f0",
+      "balanced_accuracy": 0.8247,
+      "lsd_sensitivity": 0.8033,
+      "specificity": 0.8462,
+      "auroc": 0.8565
+    },
+    {
+      "model": "metadata_forest",
+      "run": "s2_f1",
+      "balanced_accuracy": 0.8536,
+      "lsd_sensitivity": 0.8033,
+      "specificity": 0.9038,
+      "auroc": 0.9317
+    },
+    {
+      "model": "metadata_forest",
+      "run": "s2_f2",
+      "balanced_accuracy": 0.8372,
+      "lsd_sensitivity": 0.7705,
+      "specificity": 0.9038,
+      "auroc": 0.8886
+    },
+    {
+      "model": "metadata_forest",
+      "run": "s2_f3",
+      "balanced_accuracy": 0.8185,
+      "lsd_sensitivity": 0.8197,
+      "specificity": 0.8173,
+      "auroc": 0.877
+    },
+    {
+      "model": "metadata_forest",
+      "run": "s2_f4",
+      "balanced_accuracy": 0.8782,
+      "lsd_sensitivity": 0.8333,
+      "specificity": 0.9231,
+      "auroc": 0.9254
+    }
+  ],
+  "oof_sha256": "686db679b32cabbab7bc10264ac78ae0d204d369ea0eb16e0f01e3336a81bd2b"
+}

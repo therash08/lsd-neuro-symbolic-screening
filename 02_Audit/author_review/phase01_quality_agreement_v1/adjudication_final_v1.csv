@@ -1,0 +1,44 @@
+﻿blind_id,image_id,study_class,ai_decision,ai_reason,my_decision,my_reason,notes,adjudication,adjudication_note,final_decision,final_matches
+A007,V1472,Healthy,KEEP,assessable_body_despite_rotation,EXCLUDE,,,screening kept: borderline,"rotated, several animals; front animal visible",KEEP,screening
+A011,V0065,Healthy,KEEP,no_clear_exclusion_reason,EXCLUDE,,,screening kept: clear rule,head-neck or trunk skin clearly visible,KEEP,screening
+A015,V1256,Healthy,KEEP,no_clear_exclusion_reason,EXCLUDE,,,screening kept: clear rule,head-neck or trunk skin clearly visible,KEEP,screening
+A026,V0347,Healthy,EXCLUDE,illustration_cutout_or_artificial_graphic,KEEP,,,screening kept: borderline,possible painting or illustration,EXCLUDE,screening
+A029,V0128,Healthy,EXCLUDE,suspected_non_target_species_buffalo,KEEP,,,screening kept: clear rule,suspected buffalo,EXCLUDE,screening
+A031,V1178,Healthy,KEEP,no_clear_exclusion_reason,EXCLUDE,,,screening kept: clear rule,head-neck or trunk skin clearly visible,KEEP,screening
+A032,V0139,LSD,EXCLUDE,severe_artificial_distortion,KEEP,,,screening kept: clear rule,severe colour distortion,EXCLUDE,screening
+A034,V0993,Healthy,EXCLUDE,muzzle_dominant_closeup,KEEP,,,changed: screening broke rule,"eyes, forehead and ears visible; not a muzzle-only close-up",KEEP,author
+A038,V1028,Healthy,EXCLUDE,distant_or_insufficient_subject_visibility,KEEP,,,screening kept: clear rule,distant subjects,EXCLUDE,screening
+A039,V1417,Healthy,KEEP,assessable_head_and_neck_skin,EXCLUDE,,,screening kept: clear rule,head-neck or trunk skin clearly visible,KEEP,screening
+A043,V0692,LSD,EXCLUDE,explicit_disease_text_label_leakage,KEEP,,,screening kept: clear rule,disease text in image,EXCLUDE,screening
+A050,V0700,Healthy,KEEP,no_clear_exclusion_reason,EXCLUDE,,,screening kept: clear rule,head-neck or trunk skin clearly visible,KEEP,screening
+A052,V1603,Healthy,KEEP,assessable_head_and_neck_skin,EXCLUDE,,,screening kept: clear rule,head-neck or trunk skin clearly visible,KEEP,screening
+A053,V1587,LSD,EXCLUDE,severe_blur_or_unclear_body_region,KEEP,,,screening kept: borderline,"hazy, low contrast",EXCLUDE,screening
+A057,V0874,Healthy,KEEP,no_clear_exclusion_reason,EXCLUDE,,,screening kept: clear rule,head-neck or trunk skin clearly visible,KEEP,screening
+A059,V1715,LSD,EXCLUDE,explicit_disease_text_label_leakage,KEEP,,,screening kept: clear rule,disease text in image,EXCLUDE,screening
+A061,V1667,Healthy,EXCLUDE,muzzle_dominant_closeup,KEEP,,,changed: screening broke rule,"face, neck and shoulder visible; not a muzzle-only close-up",KEEP,author
+A065,V0808,Healthy,EXCLUDE,suspected_non_target_species_buffalo,KEEP,,,screening kept: clear rule,suspected buffalo,EXCLUDE,screening
+A068,V0016,Healthy,EXCLUDE,crowded_scene_insufficient_skin_detail,KEEP,,,screening kept: clear rule,"crowded, overlapping animals",EXCLUDE,screening
+A074,V0433,Healthy,KEEP,no_clear_exclusion_reason,EXCLUDE,,,screening kept: borderline,pipes in front and colour cast; heads visible,KEEP,screening
+A077,V0375,Healthy,KEEP,no_clear_exclusion_reason,EXCLUDE,,,screening kept: clear rule,head-neck or trunk skin clearly visible,KEEP,screening
+A085,V0887,LSD,EXCLUDE,grayscale_image,KEEP,,,screening kept: clear rule,grayscale,EXCLUDE,screening
+A093,V1717,Healthy,KEEP,assessable_head_and_neck_skin,EXCLUDE,,,screening kept: clear rule,head-neck or trunk skin clearly visible,KEEP,screening
+A096,V0005,LSD,EXCLUDE,multiple_rectangular_overlays,KEEP,,,screening kept: borderline,small rectangular overlays on trunk,EXCLUDE,screening
+A101,V1423,Healthy,KEEP,assessable_despite_watermark,EXCLUDE,,,screening kept: clear rule,head-neck or trunk skin clearly visible,KEEP,screening
+A102,V0856,Healthy,KEEP,no_clear_exclusion_reason,EXCLUDE,,,screening kept: clear rule,head-neck or trunk skin clearly visible,KEEP,screening
+A106,V0050,LSD,EXCLUDE,poor_visibility_and_overlay,KEEP,,,screening kept: borderline,poor visibility and overlay,EXCLUDE,screening
+A112,V0881,LSD,EXCLUDE,severe_blur_or_distortion,KEEP,,,screening kept: clear rule,severe blur,EXCLUDE,screening
+A130,V1562,Healthy,KEEP,assessable_head_and_neck_skin,EXCLUDE,,,screening kept: clear rule,head-neck or trunk skin clearly visible,KEEP,screening
+A131,V0841,Healthy,EXCLUDE,prominent_watermark,KEEP,,,screening kept: clear rule,prominent stock watermark,EXCLUDE,screening
+A132,V1739,LSD,EXCLUDE,human_dominant_scene,KEEP,,,screening kept: borderline,person and dye cover much of the trunk,EXCLUDE,screening
+A133,V1826,Healthy,KEEP,sufficient_visible_cattle_region,EXCLUDE,,,screening kept: clear rule,head-neck or trunk skin clearly visible,KEEP,screening
+A146,V1419,Healthy,KEEP,sufficient_visible_cattle_region,EXCLUDE,,,screening kept: clear rule,head-neck or trunk skin clearly visible,KEEP,screening
+A156,V0560,Healthy,EXCLUDE,bar_occlusion_insufficient_skin_detail,KEEP,,,screening kept: clear rule,bars in front of animals,EXCLUDE,screening
+A163,V0581,LSD,KEEP,no_clear_exclusion_reason,EXCLUDE,,,screening kept: clear rule,head-neck or trunk skin clearly visible,KEEP,screening
+A167,V0248,Healthy,EXCLUDE,insufficient_assessable_cattle_region,KEEP,,,screening kept: borderline,"dark coats behind bars, many animals",EXCLUDE,screening
+A172,V0564,Healthy,KEEP,no_clear_exclusion_reason,EXCLUDE,,,screening kept: borderline,wide barn view; heads visible,KEEP,screening
+A173,V1340,Healthy,EXCLUDE,text_graphic_or_annotated_image,KEEP,,,screening kept: borderline,scanned print with label text,EXCLUDE,screening
+A176,V0535,LSD,EXCLUDE,blurred_body_crop,KEEP,,,screening kept: borderline,blurred crop,EXCLUDE,screening
+A191,V1014,Healthy,EXCLUDE,prominent_watermark_or_overlay,KEEP,,,screening kept: clear rule,prominent stock watermark on face,EXCLUDE,screening
+A192,V1214,LSD,EXCLUDE,grayscale_image,KEEP,,,screening kept: clear rule,grayscale,EXCLUDE,screening
+A194,G106-1,LSD,KEEP,selected_representative,EXCLUDE,,,screening kept: clear rule,head-neck or trunk skin clearly visible,KEEP,screening
+A197,V0027,Healthy,EXCLUDE,distant_subject_insufficient_detail,KEEP,,,screening kept: borderline,small subject at a distance,EXCLUDE,screening

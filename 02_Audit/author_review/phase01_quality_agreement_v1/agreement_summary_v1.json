@@ -1,0 +1,28 @@
+{
+  "n": 200,
+  "agreement": 0.785,
+  "kappa": 0.57,
+  "kappa_ci95": [
+    0.45,
+    0.68
+  ],
+  "by_class": {
+    "Healthy": {
+      "n": 125,
+      "agreement": 0.76,
+      "kappa": 0.517
+    },
+    "LSD": {
+      "n": 75,
+      "agreement": 0.827,
+      "kappa": 0.642
+    }
+  },
+  "disagreements": 43,
+  "decisions_changed": 0,
+  "note": "Author second-rater on quality rules only; not a veterinary review.",
+  "rater_influenced_ids": [
+    "A001"
+  ],
+  "influence_note": "For A001 the muzzle rule was applied by Claude in chat before the rater answered."
+}
