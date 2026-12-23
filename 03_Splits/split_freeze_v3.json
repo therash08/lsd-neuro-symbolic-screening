@@ -1,0 +1,26 @@
+{
+  "phase": "02_split",
+  "version": "v3",
+  "status": "test fold locked",
+  "replaces": {
+    "file": "split_manifest_v2.csv",
+    "sha256": "94ec797cfb3b6efd20599069549c29a6d3ebc84bb28e2b76f8eaa7e4e2cbfa19"
+  },
+  "change": "V1026 removed from development; every other image keeps its place in all runs",
+  "reason": "file name says foot-and-mouth disease; vet answer uncertain; FMD is outside the study (D06). Decided after the baselines on split v2 were seen; all eight models had classified this image as LSD in every run",
+  "split_manifest_sha256": "713769ad3415814dca01e49dffad500d573869336ab82bf78ab929784c6cb285",
+  "test_ids_sha256": "262216260888536e8ecd1be8151778737304b895848432d26ae650913f505f4a",
+  "groups": 977,
+  "counts": {
+    "dev": {
+      "Healthy": 520,
+      "LSD": 303
+    },
+    "test": {
+      "Healthy": 130,
+      "LSD": 77
+    }
+  },
+  "max_class_share_difference_points": 0.72,
+  "date": "2026-12-23"
+}
