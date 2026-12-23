@@ -1,0 +1,11 @@
+﻿Model,Balanced accuracy,LSD sensitivity,Specificity,AUROC
+ConvNeXt-Tiny,0.918,0.919,0.918,0.981
+DenseNet121,0.917,0.923,0.911,0.981
+EfficientNet-B0,0.916,0.925,0.907,0.978
+ResNet18,0.907,0.907,0.907,0.976
+ResNet50,0.907,0.903,0.91,0.975
+MobileNetV2,0.903,0.892,0.913,0.978
+ViT-B/16,0.9,0.911,0.889,0.973
+YOLO11n-cls,0.9,0.901,0.898,0.969
+"EfficientNet-B0, cattle only",0.898,0.906,0.89,0.969
+"EfficientNet-B0, background only",0.806,0.826,0.786,0.894

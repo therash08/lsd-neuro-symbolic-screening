@@ -1,0 +1,83 @@
+{
+  "split": "v3",
+  "main_model": "efficientnet_b0",
+  "within_0.01_of_best": [
+    "convnext_tiny",
+    "densenet121",
+    "efficientnet_b0"
+  ],
+  "shortcut_floors": {
+    "original_size_only": 0.8312,
+    "shape_and_sharpness_224": 0.598
+  },
+  "all_images": {
+    "full": [
+      0.9161,
+      0.8992,
+      0.9321
+    ],
+    "cow_only": [
+      0.8976,
+      0.8805,
+      0.9151
+    ],
+    "background_only": [
+      0.806,
+      0.7818,
+      0.8297
+    ]
+  },
+  "size_matched": {
+    "full": [
+      0.8604,
+      0.819,
+      0.8961
+    ],
+    "cow_only": [
+      0.8343,
+      0.7925,
+      0.8724
+    ],
+    "background_only": [
+      0.7528,
+      0.7119,
+      0.7978
+    ]
+  },
+  "misleading_background": {
+    "images": 148,
+    "full": [
+      0.7489,
+      0.6739,
+      0.819
+    ],
+    "cow_only": [
+      0.7552,
+      0.6892,
+      0.8177
+    ]
+  },
+  "ece_before": [
+    0.0259,
+    0.0181,
+    0.0407
+  ],
+  "ece_after_temperature": [
+    0.0238,
+    0.0173,
+    0.0387
+  ],
+  "folds_improved_per_seed": [
+    5,
+    3,
+    1
+  ],
+  "G1_keep_temperature": false,
+  "error_detection_auroc": [
+    0.9017,
+    0.8722,
+    0.9314
+  ],
+  "G2_passed": true,
+  "test_images_used": 0
+}

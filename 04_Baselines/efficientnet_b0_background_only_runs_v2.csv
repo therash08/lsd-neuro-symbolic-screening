@@ -1,0 +1,16 @@
+﻿model,run,balanced_accuracy,lsd_sensitivity,specificity,auroc,threshold,best_epoch,epochs,seconds
+efficientnet_b0_background_only,s0_f0,0.8182,0.9344,0.7019,0.9209,0.36,6,13,27.8909
+efficientnet_b0_background_only,s0_f1,0.8099,0.7833,0.8365,0.9031,0.645,6,13,28.7114
+efficientnet_b0_background_only,s0_f2,0.7891,0.8667,0.7115,0.8926,0.41,7,14,30.481
+efficientnet_b0_background_only,s0_f3,0.8097,0.7541,0.8654,0.9035,0.66,6,13,28.1842
+efficientnet_b0_background_only,s0_f4,0.7483,0.8525,0.6442,0.8157,0.525,4,11,24.4284
+efficientnet_b0_background_only,s1_f0,0.788,0.6721,0.9038,0.877,0.6,4,11,23.6388
+efficientnet_b0_background_only,s1_f1,0.7925,0.7869,0.7981,0.8968,0.36,14,21,45.0126
+efficientnet_b0_background_only,s1_f2,0.7917,0.8333,0.75,0.8894,0.535,4,11,23.6053
+efficientnet_b0_background_only,s1_f3,0.8363,0.8361,0.8365,0.9084,0.43,10,17,36.5554
+efficientnet_b0_background_only,s1_f4,0.8433,0.85,0.8365,0.9171,0.58,13,20,44.3291
+efficientnet_b0_background_only,s2_f0,0.8244,0.918,0.7308,0.9002,0.4,12,19,40.6371
+efficientnet_b0_background_only,s2_f1,0.7806,0.8689,0.6923,0.865,0.32,5,12,25.9426
+efficientnet_b0_background_only,s2_f2,0.8171,0.8361,0.7981,0.9083,0.635,7,14,30.0787
+efficientnet_b0_background_only,s2_f3,0.8231,0.8,0.8462,0.9046,0.68,10,17,36.9726
+efficientnet_b0_background_only,s2_f4,0.8183,0.8,0.8365,0.9095,0.53,6,13,28.2089
