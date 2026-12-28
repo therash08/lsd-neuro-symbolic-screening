@@ -1,0 +1,26 @@
+{
+  "phase": "02_split",
+  "version": "v4",
+  "status": "test fold locked",
+  "replaces": {
+    "file": "split_manifest_v3.csv",
+    "sha256": "713769ad3415814dca01e49dffad500d573869336ab82bf78ab929784c6cb285"
+  },
+  "change": "V1021 removed from development; every other image keeps its place in all runs",
+  "reason": "the picture is a painting, and drawings are not kept in this study; noted by the veterinarian. Decided after the baselines on split v3 were seen",
+  "split_manifest_sha256": "f9a352a39a7628b234e04e1083453696d8649647271eb70f54a2cac568216c5c",
+  "test_ids_sha256": "262216260888536e8ecd1be8151778737304b895848432d26ae650913f505f4a",
+  "groups": 976,
+  "counts": {
+    "dev": {
+      "Healthy": 519,
+      "LSD": 303
+    },
+    "test": {
+      "Healthy": 130,
+      "LSD": 77
+    }
+  },
+  "max_class_share_difference_points": 0.76,
+  "date": "2026-12-28"
+}

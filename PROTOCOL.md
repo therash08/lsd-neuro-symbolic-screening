@@ -1,7 +1,7 @@
-# PROTOCOL — analysis plan (DRAFT v0.2, not frozen)
+# PROTOCOL — analysis plan (v1, frozen)
 
-Status: **draft for supervisor approval**, 2026-12-23. It replaces draft v0, which is kept as `PROTOCOL_v0.md`. Once approved, write
-"v1 frozen on <date>" here. After that, change it only through a dated entry in `DECISION_LOG.md`.
+Status: **v1 frozen on 2026-12-28**. The supervisor approved draft v0.2 on 2026-12-23; sections 1 to 11 are that text, unchanged
+(copy: `PROTOCOL_v0.2.md`). Later changes are listed in section 12 and in `DECISION_LOG.md`.
 
 ## 1. What was already known when this version was written
 
@@ -106,3 +106,10 @@ resampled t-test for the eight baselines; Wilson intervals for sensitivity and s
 
 One dataset; no animal IDs; no laboratory confirmation; Healthy and LSD photos differ in size and setting; one veterinarian, who is also a
 co-author; the second rater is not a veterinarian.
+
+## 12. Amendments
+
+| No. | Date | Change | Reason |
+| --- | --- | --- | --- |
+| A1 | 2026-12-28 | V1021 is excluded. Study set: 1,029 images, 649 Healthy and 380 LSD; development 822. File: `03_Splits/split_manifest_v4.csv`. The locked test is the same | It is a painting, and drawings are not kept. The veterinarian noted it. The other images were looked at again as thumbnails (AI-assisted); no other painting was found |
+| A2 | 2026-12-28 | The veterinarian labelled 282 images before returning written corrections of the definitions | He received the definitions with the form. His comments on them will be asked for and reported |

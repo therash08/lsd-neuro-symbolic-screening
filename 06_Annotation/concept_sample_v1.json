@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "images": 282,
+  "seen_before": 182,
+  "new_from_development": {
+    "LSD": 70,
+    "Healthy": 30
+  },
+  "split_manifest_sha256": "713769ad3415814dca01e49dffad500d573869336ab82bf78ab929784c6cb285",
+  "key_sha256": "ec152731e5e8531291f821d19f328cc9c17fd2be8daf2fc5f40212af46830978",
+  "form_sha256": "39703da319c1046f97972a037272214e732bdb61ec6ed3e9d769bfffe29155b6",
+  "note": "The key is kept outside the repository. Names were drawn at random."
+}
