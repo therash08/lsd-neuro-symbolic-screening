@@ -1,0 +1,7 @@
+﻿model,balanced_accuracy,AURC,error_AUROC
+single 1,0.9117,0.0148,0.9133
+single 2,0.9159,0.0156,0.9019
+single 3,0.9227,0.0169,0.879
+single 4,0.9224,0.0178,0.8876
+single 5,0.9192,0.0145,0.9008
+five together,0.9291,0.0113,0.9129

@@ -1,0 +1,49 @@
+{
+  "images": 88,
+  "part": "development",
+  "rater_1": "veterinarian",
+  "rater_2": "first author",
+  "main_measure": "Cohen's kappa, three answers",
+  "results": [
+    {
+      "question": "Raised nodules",
+      "same answer": 0.568,
+      "kappa": 0.359,
+      "AC1": 0.36,
+      "both sure": 55,
+      "kappa when both sure": 0.545
+    },
+    {
+      "question": "Clustered lesions",
+      "same answer": 0.602,
+      "kappa": 0.417,
+      "AC1": 0.41,
+      "both sure": 55,
+      "kappa when both sure": 0.577
+    },
+    {
+      "question": "Scabs or crusting",
+      "same answer": 0.477,
+      "kappa": 0.238,
+      "AC1": 0.224,
+      "both sure": 35,
+      "kappa when both sure": 0.478
+    },
+    {
+      "question": "Visible ulceration",
+      "same answer": 0.33,
+      "kappa": 0.091,
+      "AC1": 0.021,
+      "both sure": 41,
+      "kappa when both sure": 0.057
+    },
+    {
+      "question": "Overall fits LSD",
+      "same answer": 0.534,
+      "kappa": 0.314,
+      "AC1": 0.306,
+      "both sure": 50,
+      "kappa when both sure": 0.615
+    }
+  ]
+}
