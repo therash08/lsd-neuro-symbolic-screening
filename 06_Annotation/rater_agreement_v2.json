@@ -1,0 +1,34 @@
+{
+  "round": 2,
+  "images": 56,
+  "part": "development",
+  "definitions": "definitions_v2.md",
+  "rater_1": "veterinarian",
+  "rater_2": "first author",
+  "main_measure": "Cohen's kappa, three answers",
+  "limit": 0.6,
+  "results": [
+    {
+      "sign": "Raised nodules",
+      "same_answer": 0.75,
+      "kappa": 0.608,
+      "low": 0.44,
+      "high": 0.77,
+      "both_sure": 38,
+      "kappa_both_sure": 0.757,
+      "images_with_sign": 78,
+      "passed": true
+    },
+    {
+      "sign": "Clustered lesions",
+      "same_answer": 0.732,
+      "kappa": 0.584,
+      "low": 0.417,
+      "high": 0.747,
+      "both_sure": 37,
+      "kappa_both_sure": 0.764,
+      "images_with_sign": 64,
+      "passed": false
+    }
+  ]
+}
