@@ -1,0 +1,68 @@
+{
+  "all_images": {
+    "E1": 0.9248,
+    "E2": 0.8672
+  },
+  "same_size": {
+    "E1": 0.8654,
+    "E2": 0.8285
+  },
+  "H1": {
+    "value": -0.0577,
+    "low": -0.0763,
+    "high": -0.0399,
+    "supported": false
+  },
+  "H6": {
+    "value": 0.0208,
+    "low": -0.008,
+    "high": 0.0526,
+    "supported": false
+  },
+  "marked_images": 237,
+  "veterinarian_nodule_answer_alone": 0.7746,
+  "by_answer": [
+    {
+      "class": "LSD",
+      "nodules (veterinarian)": "Yes",
+      "images": 78,
+      "E1": 0.979,
+      "E2": 0.962
+    },
+    {
+      "class": "LSD",
+      "nodules (veterinarian)": "No",
+      "images": 32,
+      "E1": 0.906,
+      "E2": 0.677
+    },
+    {
+      "class": "LSD",
+      "nodules (veterinarian)": "Cannot tell",
+      "images": 32,
+      "E1": 0.896,
+      "E2": 0.667
+    },
+    {
+      "class": "Healthy",
+      "nodules (veterinarian)": "Yes",
+      "images": 0,
+      "E1": null,
+      "E2": null
+    },
+    {
+      "class": "Healthy",
+      "nodules (veterinarian)": "No",
+      "images": 73,
+      "E1": 0.95,
+      "E2": 0.941
+    },
+    {
+      "class": "Healthy",
+      "nodules (veterinarian)": "Cannot tell",
+      "images": 22,
+      "E1": 0.758,
+      "E2": 0.788
+    }
+  ]
+}
