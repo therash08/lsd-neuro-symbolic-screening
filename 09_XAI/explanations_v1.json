@@ -1,0 +1,53 @@
+{
+  "images": 78,
+  "boxes": 242,
+  "boxes_checked_by_veterinarian": false,
+  "table": [
+    {
+      "method": "E1 Grad-CAM",
+      "heat in boxes": 0.555,
+      "box area": 0.309,
+      "difference": 0.2459,
+      "low": 0.2159,
+      "high": 0.2756,
+      "drop when hidden": 1.879,
+      "same in 3 models": 0.863
+    },
+    {
+      "method": "E1 LIME",
+      "heat in boxes": 0.504,
+      "box area": 0.309,
+      "difference": 0.1951,
+      "low": 0.1681,
+      "high": 0.2232,
+      "drop when hidden": 2.651,
+      "same in 3 models": 0.748
+    },
+    {
+      "method": "E1 SHAP",
+      "heat in boxes": 0.484,
+      "box area": 0.309,
+      "difference": 0.1754,
+      "low": 0.1526,
+      "high": 0.1991,
+      "drop when hidden": 2.562,
+      "same in 3 models": 0.714
+    },
+    {
+      "method": "E2 Grad-CAM",
+      "heat in boxes": 0.545,
+      "box area": 0.309,
+      "difference": 0.2362,
+      "low": 0.2051,
+      "high": 0.2674,
+      "drop when hidden": null,
+      "same in 3 models": 0.608
+    }
+  ],
+  "H3": {
+    "value": -0.0097,
+    "low": -0.0305,
+    "high": 0.0108,
+    "supported": false
+  }
+}

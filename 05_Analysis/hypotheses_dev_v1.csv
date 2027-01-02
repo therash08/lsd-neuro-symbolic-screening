@@ -1,0 +1,7 @@
+﻿hypothesis,statement,value,low,high,p,p_holm,supported
+H1,E2 is not more than 0.03 worse than E1,-0.0577,-0.0763,-0.0399,0.998573,1,False
+H2,Correction by the veterinarian raises E2,-0.1004,-0.146,-0.0565,0.999995,1,False
+H3,E2 looks at the nodules more than E1,-0.0097,-0.0305,0.0108,0.821391,1,False
+H4,20% referral lowers the error,-0.056,-0.0686,-0.0441,1.62339e-19,9.74035e-19,True
+H5,The rules E3 meet their criterion,-0.055,-0.0724,-0.038,1,1,False
+H6,E2 depends less on image size than E1,0.0208,-0.008,0.0526,0.0892354,0.446177,False
