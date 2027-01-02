@@ -1,0 +1,58 @@
+{
+  "H2": {
+    "images": 237,
+    "before": 0.8681,
+    "after": 0.7677,
+    "low": -0.146,
+    "high": -0.0565,
+    "supported": false
+  },
+  "damage": {
+    "blur": "Gaussian radius 2",
+    "dark": "brightness x 0.4",
+    "noise": "Gaussian SD 25",
+    "jpeg": "quality 10"
+  },
+  "bad_photos": {
+    "clean": {
+      "E1 image model": 0.925,
+      "E2 nodules only": 0.868,
+      "E3 rules": 0.812,
+      "E3 sent to vet": 0.241,
+      "E1 LSD missed": 0.073,
+      "E3 LSD missed": 0.069
+    },
+    "blur": {
+      "E1 image model": 0.837,
+      "E2 nodules only": 0.684,
+      "E3 rules": 0.759,
+      "E3 sent to vet": 0.696,
+      "E1 LSD missed": 0.129,
+      "E3 LSD missed": 0.021
+    },
+    "dark": {
+      "E1 image model": 0.915,
+      "E2 nodules only": 0.849,
+      "E3 rules": 0.82,
+      "E3 sent to vet": 0.323,
+      "E1 LSD missed": 0.065,
+      "E3 LSD missed": 0.057
+    },
+    "noise": {
+      "E1 image model": 0.484,
+      "E2 nodules only": 0.492,
+      "E3 rules": 0.496,
+      "E3 sent to vet": 0.512,
+      "E1 LSD missed": 0.393,
+      "E3 LSD missed": 0.045
+    },
+    "jpeg": {
+      "E1 image model": 0.846,
+      "E2 nodules only": 0.735,
+      "E3 rules": 0.804,
+      "E3 sent to vet": 0.571,
+      "E1 LSD missed": 0.054,
+      "E3 LSD missed": 0.018
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "balanced_accuracy": {
+    "E1": 0.9248,
+    "E2": 0.8672,
+    "E3": 0.8122
+  },
+  "error_after_15_percent_referral": {
+    "E1": 0.0287,
+    "E2": 0.0784,
+    "E3": 0.0937
+  },
+  "E3_minus_E2_balanced_accuracy": {
+    "value": -0.055,
+    "low": -0.0724,
+    "high": -0.038
+  },
+  "E3_minus_E2_error_after_referral": {
+    "value": 0.0153,
+    "low": 0.0011,
+    "high": 0.0296
+  },
+  "where_images_go": {
+    "LSD images": {
+      "Suspected LSD": 0.6084,
+      "No visible LSD signs": 0.0693,
+      "Veterinary review": 0.3223
+    },
+    "Healthy images": {
+      "Suspected LSD": 0.0212,
+      "No visible LSD signs": 0.7848,
+      "Veterinary review": 0.194
+    },
+    "all": {
+      "Suspected LSD": 0.2376,
+      "No visible LSD signs": 0.5211,
+      "Veterinary review": 0.2413
+    }
+  },
+  "referred": 0.2413,
+  "error_among_the_rest": 0.0513,
+  "E1_error_same_share": 0.0144,
+  "criterion": "not passed"
+}

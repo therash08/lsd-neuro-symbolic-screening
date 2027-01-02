@@ -1,0 +1,823 @@
+﻿image_id,study_class,group_id,result_s0,result_s1,result_s2
+G001-1,LSD,F0909,Suspected LSD,Suspected LSD,Suspected LSD
+G003-1,LSD,F0910,Suspected LSD,Suspected LSD,Suspected LSD
+G004-1,LSD,F0911,Suspected LSD,Suspected LSD,Suspected LSD
+G005-2,LSD,F0912,No visible LSD signs,Veterinary review,Veterinary review
+G007-1,LSD,F0914,Suspected LSD,Suspected LSD,Suspected LSD
+G009-1,LSD,F0915,Veterinary review,Suspected LSD,Suspected LSD
+G010-1,LSD,F0916,Suspected LSD,Suspected LSD,Suspected LSD
+G011-1,LSD,F0038,Suspected LSD,Suspected LSD,Suspected LSD
+G013-1,LSD,F0918,Veterinary review,Veterinary review,Veterinary review
+G014-2,LSD,F0919,Suspected LSD,Suspected LSD,Suspected LSD
+G015-1,LSD,F0920,Veterinary review,Veterinary review,Veterinary review
+G016-1,LSD,F0921,Suspected LSD,Veterinary review,Suspected LSD
+G022-2,Healthy,F0925,No visible LSD signs,No visible LSD signs,No visible LSD signs
+G023-1,LSD,F0006,Suspected LSD,Suspected LSD,Suspected LSD
+G024-1,LSD,F0927,Suspected LSD,Suspected LSD,Suspected LSD
+G028-2,LSD,F0928,Suspected LSD,Suspected LSD,Suspected LSD
+G030-2,LSD,F0929,Veterinary review,Veterinary review,Veterinary review
+G031-1,LSD,F0930,Suspected LSD,Suspected LSD,Suspected LSD
+G036-2,LSD,F0931,Suspected LSD,Suspected LSD,Suspected LSD
+G037-1,LSD,F0932,Suspected LSD,Suspected LSD,Suspected LSD
+G039-1,LSD,F0933,Suspected LSD,Suspected LSD,Suspected LSD
+G040-2,LSD,F0934,Veterinary review,No visible LSD signs,Veterinary review
+G042-1,LSD,F0935,Suspected LSD,Veterinary review,Suspected LSD
+G043-1,LSD,F0936,Suspected LSD,Suspected LSD,Suspected LSD
+G045-2,LSD,F0937,Veterinary review,Veterinary review,Veterinary review
+G046-2,LSD,F0938,Suspected LSD,Suspected LSD,Suspected LSD
+G047-1,LSD,F0237,Suspected LSD,Suspected LSD,Veterinary review
+G049-1,LSD,F0941,Suspected LSD,Suspected LSD,Suspected LSD
+G052-1,LSD,F0942,Suspected LSD,Veterinary review,Suspected LSD
+G054-1,LSD,F0944,Suspected LSD,Suspected LSD,Suspected LSD
+G055-2,LSD,F0945,Suspected LSD,Suspected LSD,Suspected LSD
+G057-3,LSD,F0947,Veterinary review,Suspected LSD,Suspected LSD
+G059-1,LSD,F0005,Suspected LSD,Suspected LSD,Suspected LSD
+G060-1,LSD,F0950,Suspected LSD,Suspected LSD,Suspected LSD
+G061-2,LSD,F0951,Suspected LSD,Suspected LSD,Suspected LSD
+G062-1,LSD,F0952,Veterinary review,Suspected LSD,Suspected LSD
+G063-2,Healthy,F0953,Veterinary review,Veterinary review,Veterinary review
+G064-1,LSD,F0004,Suspected LSD,Veterinary review,Suspected LSD
+G067-1,LSD,F0300,Suspected LSD,Suspected LSD,Veterinary review
+G070-2,LSD,F0955,Suspected LSD,Veterinary review,Suspected LSD
+G071-1,LSD,F0956,Suspected LSD,Veterinary review,Suspected LSD
+G073-1,LSD,F0958,Suspected LSD,Veterinary review,Suspected LSD
+G077-1,LSD,F0959,Suspected LSD,Suspected LSD,Suspected LSD
+G080-3,LSD,F0961,Veterinary review,Suspected LSD,Veterinary review
+G087-2,LSD,F0965,Suspected LSD,Veterinary review,Suspected LSD
+G088-1,LSD,F0966,Suspected LSD,Suspected LSD,Suspected LSD
+G089-1,LSD,F0967,Suspected LSD,Suspected LSD,Suspected LSD
+G090-1,LSD,F0968,No visible LSD signs,No visible LSD signs,No visible LSD signs
+G091-1,LSD,F0969,Veterinary review,Veterinary review,Veterinary review
+G092-2,LSD,F0082,Suspected LSD,Suspected LSD,Suspected LSD
+G093-1,LSD,F0970,Suspected LSD,Suspected LSD,Suspected LSD
+G094-1,LSD,F0971,Veterinary review,Suspected LSD,Veterinary review
+G095-2,LSD,F0972,Veterinary review,Veterinary review,Veterinary review
+G098-2,LSD,F0371,No visible LSD signs,No visible LSD signs,No visible LSD signs
+G099-2,LSD,F0974,Suspected LSD,Suspected LSD,Suspected LSD
+G100-2,LSD,F0975,Suspected LSD,Suspected LSD,Suspected LSD
+G101-1,LSD,F0976,Suspected LSD,Suspected LSD,Veterinary review
+G103-2,LSD,F0977,Veterinary review,Suspected LSD,Suspected LSD
+G104-2,LSD,F0391,Suspected LSD,Suspected LSD,Suspected LSD
+G106-1,LSD,F0951,Suspected LSD,Suspected LSD,Suspected LSD
+G110-1,LSD,F0981,Suspected LSD,Suspected LSD,Suspected LSD
+G111-4,LSD,F0982,Suspected LSD,Suspected LSD,Suspected LSD
+G112-1,LSD,F0983,Suspected LSD,Suspected LSD,Suspected LSD
+G113-1,LSD,F0720,Suspected LSD,Suspected LSD,Suspected LSD
+G115-4,LSD,F0371,Suspected LSD,Suspected LSD,Suspected LSD
+G116-2,LSD,F0286,Suspected LSD,Suspected LSD,Suspected LSD
+G117-2,LSD,F0987,Suspected LSD,Veterinary review,Veterinary review
+G118-1,LSD,F0988,Suspected LSD,Suspected LSD,Suspected LSD
+G119-3,LSD,F0989,Suspected LSD,Suspected LSD,Suspected LSD
+G120-2,LSD,F0990,Suspected LSD,Suspected LSD,Suspected LSD
+G121-1,LSD,F0991,Suspected LSD,Suspected LSD,Suspected LSD
+G124-1,LSD,F0527,Veterinary review,Veterinary review,Veterinary review
+G126-1,LSD,F0995,Suspected LSD,Suspected LSD,Suspected LSD
+G127-1,LSD,F0996,Veterinary review,Veterinary review,Suspected LSD
+G129-1,LSD,F0997,Suspected LSD,Suspected LSD,Suspected LSD
+G130-2,LSD,F0998,Veterinary review,Suspected LSD,Suspected LSD
+G131-3,LSD,F0004,Suspected LSD,Suspected LSD,Suspected LSD
+G132-1,LSD,F0999,Veterinary review,Veterinary review,Veterinary review
+G133-1,LSD,F1000,Veterinary review,Veterinary review,Veterinary review
+G135-2,LSD,F1001,Suspected LSD,Suspected LSD,Suspected LSD
+G136-1,Healthy,F1002,No visible LSD signs,No visible LSD signs,No visible LSD signs
+G137-1,LSD,F1003,No visible LSD signs,No visible LSD signs,No visible LSD signs
+G139-1,Healthy,F1004,No visible LSD signs,No visible LSD signs,No visible LSD signs
+G141-1,LSD,F1006,Suspected LSD,Suspected LSD,Suspected LSD
+G143-3,LSD,F1007,Suspected LSD,Suspected LSD,Suspected LSD
+G144-2,LSD,F1008,Suspected LSD,Suspected LSD,Veterinary review
+V0006,LSD,F0002,Suspected LSD,Suspected LSD,Suspected LSD
+V0007,LSD,F0003,Suspected LSD,Suspected LSD,Suspected LSD
+V0008,LSD,F0004,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0010,LSD,F0005,Suspected LSD,Suspected LSD,Suspected LSD
+V0012,LSD,F0006,Suspected LSD,Suspected LSD,Suspected LSD
+V0013,LSD,F0005,Suspected LSD,Suspected LSD,Suspected LSD
+V0014,LSD,F0007,Suspected LSD,Veterinary review,Suspected LSD
+V0018,Healthy,F0009,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0020,Healthy,F0010,Suspected LSD,Veterinary review,Suspected LSD
+V0025,LSD,F0012,Suspected LSD,Suspected LSD,Suspected LSD
+V0026,Healthy,F0013,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0030,Healthy,F0014,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0039,LSD,F0017,Veterinary review,Veterinary review,Veterinary review
+V0041,LSD,F0018,Veterinary review,Suspected LSD,Suspected LSD
+V0046,LSD,F0020,Suspected LSD,Suspected LSD,Suspected LSD
+V0047,Healthy,F0021,Veterinary review,No visible LSD signs,No visible LSD signs
+V0051,LSD,F0023,Veterinary review,No visible LSD signs,Suspected LSD
+V0052,Healthy,F0024,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0053,Healthy,F0025,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0057,Healthy,F0026,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0063,LSD,F0023,Suspected LSD,Veterinary review,Suspected LSD
+V0064,Healthy,F0029,Veterinary review,No visible LSD signs,No visible LSD signs
+V0065,Healthy,F0030,No visible LSD signs,No visible LSD signs,Veterinary review
+V0067,LSD,F0031,Suspected LSD,Veterinary review,Veterinary review
+V0068,LSD,F0032,Veterinary review,Veterinary review,Veterinary review
+V0069,Healthy,F0033,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0071,LSD,F0034,Suspected LSD,Suspected LSD,Suspected LSD
+V0073,Healthy,F0035,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0074,Healthy,F0036,Veterinary review,Veterinary review,Veterinary review
+V0075,LSD,F0037,Suspected LSD,Suspected LSD,Suspected LSD
+V0077,LSD,F0038,Suspected LSD,Suspected LSD,Suspected LSD
+V0080,Healthy,F0040,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0082,Healthy,F0041,Veterinary review,No visible LSD signs,No visible LSD signs
+V0086,Healthy,F0043,No visible LSD signs,No visible LSD signs,Veterinary review
+V0088,Healthy,F0044,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0090,Healthy,F0045,Veterinary review,Veterinary review,Veterinary review
+V0091,LSD,F0046,Suspected LSD,Suspected LSD,Suspected LSD
+V0092,LSD,F0047,Suspected LSD,Veterinary review,Suspected LSD
+V0094,Healthy,F0048,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0104,Healthy,F0052,Veterinary review,No visible LSD signs,No visible LSD signs
+V0105,Healthy,F0053,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0107,Healthy,F0054,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0108,Healthy,F0055,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0109,LSD,F0056,Veterinary review,Veterinary review,Veterinary review
+V0120,Healthy,F0058,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0125,Healthy,F0061,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0130,Healthy,F0062,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0131,Healthy,F0063,Veterinary review,Veterinary review,Veterinary review
+V0134,Healthy,F0064,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0135,Healthy,F0065,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0136,Healthy,F0066,Veterinary review,Veterinary review,Veterinary review
+V0141,Healthy,F0067,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0144,Healthy,F0068,Veterinary review,Veterinary review,Veterinary review
+V0148,Healthy,F0069,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0152,LSD,F0070,Suspected LSD,Veterinary review,Suspected LSD
+V0153,Healthy,F0071,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0154,LSD,F0072,Suspected LSD,Suspected LSD,Suspected LSD
+V0157,LSD,F0056,Suspected LSD,Suspected LSD,Suspected LSD
+V0161,LSD,F0076,Veterinary review,Suspected LSD,Suspected LSD
+V0163,Healthy,F0078,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0164,Healthy,F0079,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0167,Healthy,F0080,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0183,LSD,F0082,Suspected LSD,Suspected LSD,Suspected LSD
+V0186,LSD,F0083,Veterinary review,Suspected LSD,Veterinary review
+V0189,Healthy,F0085,Veterinary review,Veterinary review,Veterinary review
+V0190,Healthy,F0086,Veterinary review,No visible LSD signs,No visible LSD signs
+V0192,Healthy,F0087,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0193,Healthy,F0088,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0194,Healthy,F0089,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0202,LSD,F0091,Suspected LSD,Suspected LSD,Suspected LSD
+V0205,LSD,F0093,Suspected LSD,Suspected LSD,Suspected LSD
+V0213,Healthy,F0095,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0215,Healthy,F0096,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0218,Healthy,F0098,Veterinary review,No visible LSD signs,Veterinary review
+V0220,LSD,F0099,Suspected LSD,Suspected LSD,Suspected LSD
+V0221,Healthy,F0100,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0222,LSD,F0101,Suspected LSD,Veterinary review,Veterinary review
+V0224,Healthy,F0102,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0225,LSD,F0103,Veterinary review,Suspected LSD,Veterinary review
+V0226,Healthy,F0104,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0231,Healthy,F0106,Veterinary review,Veterinary review,Veterinary review
+V0238,Healthy,F0109,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0240,Healthy,F0110,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0241,LSD,F0111,Suspected LSD,Veterinary review,Suspected LSD
+V0244,Healthy,F0112,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0245,LSD,F0113,Suspected LSD,Suspected LSD,Suspected LSD
+V0249,Healthy,F0114,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0253,Healthy,F0116,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0255,LSD,F0117,Veterinary review,Veterinary review,Veterinary review
+V0256,Healthy,F0118,Veterinary review,No visible LSD signs,No visible LSD signs
+V0257,Healthy,F0119,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0258,Healthy,F0086,Veterinary review,No visible LSD signs,No visible LSD signs
+V0259,Healthy,F0120,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0260,Healthy,F0121,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0263,Healthy,F0123,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0264,Healthy,F0124,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0266,Healthy,F0125,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0267,Healthy,F0126,No visible LSD signs,Veterinary review,No visible LSD signs
+V0268,LSD,F0127,Suspected LSD,Veterinary review,Veterinary review
+V0274,Healthy,F0129,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0281,LSD,F0131,Suspected LSD,Suspected LSD,Suspected LSD
+V0282,Healthy,F0132,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0287,Healthy,F0134,No visible LSD signs,Veterinary review,No visible LSD signs
+V0288,Healthy,F0135,No visible LSD signs,Suspected LSD,Veterinary review
+V0289,Healthy,F0136,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0290,LSD,F0137,Suspected LSD,Suspected LSD,Suspected LSD
+V0292,Healthy,F0138,No visible LSD signs,Veterinary review,No visible LSD signs
+V0293,Healthy,F0139,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0294,Healthy,F0140,Suspected LSD,Suspected LSD,Suspected LSD
+V0297,Healthy,F0141,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0298,LSD,F0142,Veterinary review,Veterinary review,Veterinary review
+V0302,Healthy,F0143,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0312,Healthy,F0147,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0316,LSD,F0149,Veterinary review,Veterinary review,Veterinary review
+V0321,LSD,F0150,Veterinary review,Veterinary review,Veterinary review
+V0323,Healthy,F0151,Veterinary review,No visible LSD signs,No visible LSD signs
+V0324,LSD,F0152,Suspected LSD,Suspected LSD,Suspected LSD
+V0325,Healthy,F0153,Veterinary review,Veterinary review,No visible LSD signs
+V0326,Healthy,F0154,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0329,LSD,F0155,Veterinary review,Veterinary review,Veterinary review
+V0330,Healthy,F0156,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0331,Healthy,F0157,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0335,LSD,F0158,Veterinary review,Suspected LSD,Suspected LSD
+V0338,Healthy,F0159,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0341,LSD,F0161,Suspected LSD,Suspected LSD,Suspected LSD
+V0344,Healthy,F0062,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0351,LSD,F0017,Suspected LSD,Suspected LSD,Suspected LSD
+V0353,Healthy,F0166,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0354,LSD,F0167,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0356,Healthy,F0168,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0359,Healthy,F0169,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0360,Healthy,F0170,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0362,Healthy,F0171,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0363,Healthy,F0172,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0364,Healthy,F0173,Veterinary review,Suspected LSD,Suspected LSD
+V0365,Healthy,F0174,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0367,Healthy,F0154,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0370,Healthy,F0176,Veterinary review,No visible LSD signs,No visible LSD signs
+V0375,Healthy,F0177,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0377,Healthy,F0178,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0379,LSD,F0179,Suspected LSD,Suspected LSD,Veterinary review
+V0384,Healthy,F0181,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0385,LSD,F0182,Veterinary review,Veterinary review,Veterinary review
+V0388,Healthy,F0183,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0389,LSD,F0184,Suspected LSD,Suspected LSD,Suspected LSD
+V0403,Healthy,F0188,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0408,LSD,F0190,Veterinary review,Veterinary review,Veterinary review
+V0411,Healthy,F0191,Veterinary review,Suspected LSD,Veterinary review
+V0414,Healthy,F0192,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0419,LSD,F0194,Veterinary review,Veterinary review,Veterinary review
+V0422,Healthy,F0196,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0425,Healthy,F0199,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0433,Healthy,F0200,Veterinary review,Veterinary review,Veterinary review
+V0434,LSD,F0201,No visible LSD signs,Veterinary review,Veterinary review
+V0440,LSD,F0202,Veterinary review,Veterinary review,Veterinary review
+V0441,Healthy,F0203,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0447,Healthy,F0204,Veterinary review,Veterinary review,Veterinary review
+V0448,Healthy,F0205,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0449,Healthy,F0206,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0450,LSD,F0207,Suspected LSD,Suspected LSD,Veterinary review
+V0451,Healthy,F0208,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0454,Healthy,F0209,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0457,Healthy,F0210,No visible LSD signs,No visible LSD signs,Veterinary review
+V0460,Healthy,F0212,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0461,Healthy,F0213,Veterinary review,Veterinary review,No visible LSD signs
+V0462,LSD,F0214,Suspected LSD,Suspected LSD,Suspected LSD
+V0463,LSD,F0215,No visible LSD signs,No visible LSD signs,Veterinary review
+V0464,Healthy,F0216,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0465,Healthy,F0217,Veterinary review,Veterinary review,Veterinary review
+V0469,LSD,F0219,Suspected LSD,Veterinary review,Suspected LSD
+V0477,Healthy,F0223,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0479,Healthy,F0224,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0480,Healthy,F0225,Veterinary review,No visible LSD signs,No visible LSD signs
+V0487,Healthy,F0229,No visible LSD signs,Veterinary review,No visible LSD signs
+V0499,Healthy,F0234,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0501,LSD,F0235,Veterinary review,Veterinary review,Veterinary review
+V0503,Healthy,F0236,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0505,LSD,F0237,Veterinary review,Veterinary review,Veterinary review
+V0506,LSD,F0238,No visible LSD signs,Veterinary review,No visible LSD signs
+V0507,Healthy,F0239,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0512,Healthy,F0240,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0513,Healthy,F0241,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0516,Healthy,F0242,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0517,Healthy,F0243,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0520,Healthy,F0244,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0523,Healthy,F0245,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0527,Healthy,F0246,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0528,Healthy,F0247,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0537,Healthy,F0251,Veterinary review,Veterinary review,Veterinary review
+V0538,Healthy,F0252,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0539,Healthy,F0253,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0540,Healthy,F0254,No visible LSD signs,No visible LSD signs,Suspected LSD
+V0544,Healthy,F0256,Suspected LSD,Veterinary review,Veterinary review
+V0545,Healthy,F0257,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0548,LSD,F0259,Suspected LSD,Suspected LSD,Suspected LSD
+V0552,Healthy,F0260,Veterinary review,Veterinary review,No visible LSD signs
+V0554,Healthy,F0261,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0555,LSD,F0262,Veterinary review,Veterinary review,No visible LSD signs
+V0556,Healthy,F0263,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0558,LSD,F0099,Suspected LSD,Suspected LSD,Suspected LSD
+V0561,Healthy,F0265,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0565,LSD,F0267,Suspected LSD,Suspected LSD,Suspected LSD
+V0569,Healthy,F0268,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0576,LSD,F0270,Suspected LSD,Suspected LSD,Suspected LSD
+V0578,LSD,F0004,Suspected LSD,Suspected LSD,Suspected LSD
+V0579,LSD,F0272,No visible LSD signs,Veterinary review,Veterinary review
+V0581,LSD,F0274,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0582,Healthy,F0275,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0583,Healthy,F0276,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0586,LSD,F0277,Veterinary review,Suspected LSD,Suspected LSD
+V0587,LSD,F0278,Suspected LSD,Suspected LSD,Suspected LSD
+V0591,LSD,F0279,Veterinary review,Suspected LSD,Veterinary review
+V0596,Healthy,F0281,Veterinary review,No visible LSD signs,No visible LSD signs
+V0597,Healthy,F0282,No visible LSD signs,Veterinary review,No visible LSD signs
+V0598,Healthy,F0283,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0599,LSD,F0284,Suspected LSD,Suspected LSD,Suspected LSD
+V0600,LSD,F0285,Suspected LSD,Veterinary review,Suspected LSD
+V0603,LSD,F0286,Suspected LSD,Suspected LSD,Suspected LSD
+V0604,Healthy,F0287,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0606,LSD,F0288,Suspected LSD,Suspected LSD,Suspected LSD
+V0609,Healthy,F0290,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0617,Healthy,F0292,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0628,Healthy,F0295,Veterinary review,Veterinary review,No visible LSD signs
+V0630,Healthy,F0296,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0632,Healthy,F0298,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0633,LSD,F0299,Veterinary review,Suspected LSD,Suspected LSD
+V0635,LSD,F0300,Veterinary review,Veterinary review,Veterinary review
+V0639,LSD,F0302,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0640,Healthy,F0303,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0646,Healthy,F0306,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0649,Healthy,F0308,No visible LSD signs,Veterinary review,No visible LSD signs
+V0650,Healthy,F0309,Veterinary review,Veterinary review,Veterinary review
+V0651,Healthy,F0310,No visible LSD signs,No visible LSD signs,Veterinary review
+V0652,LSD,F0311,Veterinary review,Suspected LSD,Suspected LSD
+V0657,Healthy,F0313,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0660,Healthy,F0314,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0665,Healthy,F0315,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0667,Healthy,F0316,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0668,Healthy,F0317,Suspected LSD,Suspected LSD,Suspected LSD
+V0669,LSD,F0318,Suspected LSD,Suspected LSD,Suspected LSD
+V0671,LSD,F0320,Suspected LSD,Suspected LSD,Suspected LSD
+V0672,LSD,F0321,Veterinary review,Veterinary review,Veterinary review
+V0674,Healthy,F0322,Veterinary review,Veterinary review,Veterinary review
+V0676,Healthy,F0323,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0677,LSD,F0324,Suspected LSD,Veterinary review,Suspected LSD
+V0679,Healthy,F0325,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0680,Healthy,F0326,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0685,Healthy,F0327,Suspected LSD,Veterinary review,Veterinary review
+V0688,Healthy,F0328,No visible LSD signs,Veterinary review,Veterinary review
+V0691,Healthy,F0329,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0699,Healthy,F0330,Veterinary review,Veterinary review,Veterinary review
+V0700,Healthy,F0331,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0702,Healthy,F0332,Veterinary review,Veterinary review,Veterinary review
+V0705,Healthy,F0333,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0707,Healthy,F0334,Veterinary review,Veterinary review,No visible LSD signs
+V0710,Healthy,F0335,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0714,Healthy,F0337,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0718,Healthy,F0339,Veterinary review,No visible LSD signs,Veterinary review
+V0719,Healthy,F0340,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0720,LSD,F0047,Suspected LSD,Suspected LSD,Suspected LSD
+V0721,LSD,F0341,Suspected LSD,Veterinary review,Suspected LSD
+V0726,LSD,F0342,Suspected LSD,Suspected LSD,Suspected LSD
+V0732,Healthy,F0343,Veterinary review,Veterinary review,Veterinary review
+V0733,Healthy,F0344,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0734,Healthy,F0345,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0735,Healthy,F0346,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0737,Healthy,F0348,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0744,LSD,F0350,Suspected LSD,Suspected LSD,Veterinary review
+V0745,LSD,F0351,Veterinary review,Veterinary review,Veterinary review
+V0747,Healthy,F0352,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0749,LSD,F0353,Suspected LSD,Suspected LSD,Suspected LSD
+V0750,Healthy,F0354,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0753,LSD,F0355,Suspected LSD,Suspected LSD,Suspected LSD
+V0759,LSD,F0357,No visible LSD signs,No visible LSD signs,Veterinary review
+V0760,Healthy,F0358,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0763,LSD,F0359,Suspected LSD,Suspected LSD,Suspected LSD
+V0765,Healthy,F0360,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0767,LSD,F0362,Veterinary review,Suspected LSD,Veterinary review
+V0768,Healthy,F0363,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0769,Healthy,F0364,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0770,Healthy,F0126,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0771,Healthy,F0365,Veterinary review,No visible LSD signs,Veterinary review
+V0781,Healthy,F0368,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0783,Healthy,F0369,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0785,LSD,F0371,Veterinary review,Veterinary review,Suspected LSD
+V0786,Healthy,F0372,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0787,LSD,F0373,Veterinary review,Veterinary review,Veterinary review
+V0792,Healthy,F0374,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0799,Healthy,F0375,Veterinary review,No visible LSD signs,No visible LSD signs
+V0800,Healthy,F0376,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0802,LSD,F0377,Suspected LSD,Veterinary review,Veterinary review
+V0804,LSD,F0378,Suspected LSD,Veterinary review,Suspected LSD
+V0807,Healthy,F0380,Veterinary review,No visible LSD signs,No visible LSD signs
+V0815,Healthy,F0381,No visible LSD signs,No visible LSD signs,Veterinary review
+V0818,Healthy,F0382,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0821,Healthy,F0260,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0823,LSD,F0383,Suspected LSD,Suspected LSD,Suspected LSD
+V0830,LSD,F0384,Suspected LSD,Suspected LSD,Suspected LSD
+V0832,LSD,F0385,Veterinary review,Veterinary review,Veterinary review
+V0834,Healthy,F0386,Suspected LSD,No visible LSD signs,Suspected LSD
+V0839,Healthy,F0387,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0842,Healthy,F0388,Veterinary review,No visible LSD signs,Veterinary review
+V0845,Healthy,F0389,Suspected LSD,Suspected LSD,Veterinary review
+V0847,LSD,F0390,No visible LSD signs,No visible LSD signs,Veterinary review
+V0849,LSD,F0391,Suspected LSD,Suspected LSD,Suspected LSD
+V0852,Healthy,F0392,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0854,LSD,F0393,Suspected LSD,Veterinary review,Suspected LSD
+V0856,Healthy,F0394,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0857,LSD,F0395,Veterinary review,Veterinary review,Veterinary review
+V0858,Healthy,F0396,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0862,Healthy,F0397,No visible LSD signs,Veterinary review,No visible LSD signs
+V0865,LSD,F0398,Veterinary review,Veterinary review,Veterinary review
+V0866,Healthy,F0399,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0867,LSD,F0400,Veterinary review,Veterinary review,Veterinary review
+V0868,LSD,F0401,Veterinary review,Veterinary review,Veterinary review
+V0870,Healthy,F0402,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0874,Healthy,F0405,No visible LSD signs,No visible LSD signs,Veterinary review
+V0875,Healthy,F0406,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0876,Healthy,F0407,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0879,Healthy,F0408,No visible LSD signs,No visible LSD signs,Veterinary review
+V0882,Healthy,F0410,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0889,LSD,F0411,Veterinary review,Veterinary review,Veterinary review
+V0890,Healthy,F0412,Veterinary review,No visible LSD signs,No visible LSD signs
+V0891,LSD,F0413,Veterinary review,Suspected LSD,Suspected LSD
+V0892,LSD,F0414,Suspected LSD,Suspected LSD,Suspected LSD
+V0895,Healthy,F0416,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0896,Healthy,F0417,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0897,LSD,F0418,Veterinary review,Veterinary review,Veterinary review
+V0898,Healthy,F0419,Veterinary review,Veterinary review,Veterinary review
+V0899,Healthy,F0420,Veterinary review,Veterinary review,Veterinary review
+V0903,Healthy,F0421,No visible LSD signs,No visible LSD signs,Veterinary review
+V0905,Healthy,F0422,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0906,Healthy,F0423,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0909,Healthy,F0424,No visible LSD signs,Veterinary review,No visible LSD signs
+V0910,Healthy,F0425,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0911,Healthy,F0426,No visible LSD signs,No visible LSD signs,Veterinary review
+V0912,LSD,F0427,Suspected LSD,Suspected LSD,Suspected LSD
+V0916,Healthy,F0429,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0924,LSD,F0432,Veterinary review,Veterinary review,Veterinary review
+V0928,Healthy,F0433,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0929,Healthy,F0434,No visible LSD signs,No visible LSD signs,Veterinary review
+V0932,Healthy,F0436,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0933,Healthy,F0437,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0935,Healthy,F0438,Veterinary review,No visible LSD signs,No visible LSD signs
+V0936,Healthy,F0439,Veterinary review,Veterinary review,No visible LSD signs
+V0939,Healthy,F0440,Veterinary review,Veterinary review,Veterinary review
+V0947,Healthy,F0441,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0948,LSD,F0442,Suspected LSD,No visible LSD signs,Veterinary review
+V0951,Healthy,F0443,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0952,LSD,F0444,Suspected LSD,Suspected LSD,Veterinary review
+V0953,Healthy,F0445,Veterinary review,Veterinary review,Veterinary review
+V0954,LSD,F0446,Suspected LSD,Suspected LSD,Suspected LSD
+V0956,Healthy,F0447,Veterinary review,Veterinary review,Veterinary review
+V0957,Healthy,F0448,Veterinary review,No visible LSD signs,No visible LSD signs
+V0959,Healthy,F0449,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0960,LSD,F0450,Suspected LSD,Suspected LSD,Suspected LSD
+V0962,Healthy,F0451,No visible LSD signs,Veterinary review,Veterinary review
+V0963,Healthy,F0452,Veterinary review,Veterinary review,No visible LSD signs
+V0967,Healthy,F0453,Veterinary review,No visible LSD signs,No visible LSD signs
+V0969,Healthy,F0455,Veterinary review,Veterinary review,Veterinary review
+V0970,Healthy,F0456,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0972,Healthy,F0457,No visible LSD signs,Veterinary review,Veterinary review
+V0978,LSD,F0458,Suspected LSD,Suspected LSD,Suspected LSD
+V0984,Healthy,F0460,No visible LSD signs,No visible LSD signs,Veterinary review
+V0985,LSD,F0461,Veterinary review,No visible LSD signs,Veterinary review
+V0987,Healthy,F0463,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0993,Healthy,F1010,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0995,LSD,F0464,Suspected LSD,Suspected LSD,Veterinary review
+V0996,Healthy,F0465,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0997,Healthy,F0466,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V0998,LSD,F0467,Suspected LSD,Veterinary review,Suspected LSD
+V0999,LSD,F0468,Veterinary review,Veterinary review,Veterinary review
+V1009,LSD,F0470,Suspected LSD,Suspected LSD,Veterinary review
+V1020,Healthy,F0473,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1023,Healthy,F0475,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1027,Healthy,F0477,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1032,Healthy,F0478,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1033,Healthy,F0479,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1034,Healthy,F0480,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1036,Healthy,F0481,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1041,Healthy,F0482,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1042,LSD,F0483,Veterinary review,Suspected LSD,Veterinary review
+V1045,Healthy,F0484,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1048,Healthy,F0485,No visible LSD signs,Veterinary review,No visible LSD signs
+V1050,Healthy,F0486,Veterinary review,Veterinary review,Veterinary review
+V1052,Healthy,F0487,Veterinary review,Veterinary review,No visible LSD signs
+V1056,LSD,F0056,Veterinary review,No visible LSD signs,Veterinary review
+V1057,Healthy,F0489,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1059,Healthy,F0490,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1062,Healthy,F0492,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1063,Healthy,F0493,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1072,Healthy,F0497,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1074,LSD,F0498,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1075,Healthy,F0499,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1081,Healthy,F0502,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1086,LSD,F0504,Veterinary review,Veterinary review,Suspected LSD
+V1095,LSD,F0505,Veterinary review,Veterinary review,Suspected LSD
+V1096,LSD,F0506,Suspected LSD,Suspected LSD,Suspected LSD
+V1098,Healthy,F0508,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1101,Healthy,F0509,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1113,Healthy,F0511,No visible LSD signs,Veterinary review,No visible LSD signs
+V1114,Healthy,F0512,Veterinary review,Veterinary review,Veterinary review
+V1119,LSD,F0514,Suspected LSD,Suspected LSD,Suspected LSD
+V1122,Healthy,F0515,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1124,Healthy,F0516,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1125,Healthy,F0517,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1126,Healthy,F0518,No visible LSD signs,Veterinary review,Veterinary review
+V1129,Healthy,F0519,No visible LSD signs,No visible LSD signs,Veterinary review
+V1133,Healthy,F0520,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1135,Healthy,F0521,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1136,Healthy,F0522,Veterinary review,Veterinary review,Veterinary review
+V1143,LSD,F0525,Suspected LSD,Suspected LSD,Suspected LSD
+V1145,Healthy,F0526,Veterinary review,No visible LSD signs,Veterinary review
+V1147,LSD,F0527,Suspected LSD,Suspected LSD,Veterinary review
+V1150,LSD,F0528,Veterinary review,Veterinary review,Suspected LSD
+V1152,LSD,F0530,Suspected LSD,Suspected LSD,Suspected LSD
+V1154,LSD,F0531,Veterinary review,Veterinary review,Veterinary review
+V1155,Healthy,F0532,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1156,Healthy,F0533,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1157,Healthy,F0534,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1158,LSD,F0535,Suspected LSD,Suspected LSD,Suspected LSD
+V1159,Healthy,F0536,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1168,Healthy,F0537,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1170,LSD,F0538,Veterinary review,Suspected LSD,Suspected LSD
+V1171,Healthy,F0539,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1174,LSD,F0540,Suspected LSD,Suspected LSD,Suspected LSD
+V1175,Healthy,F0541,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1177,Healthy,F0542,No visible LSD signs,Veterinary review,No visible LSD signs
+V1178,Healthy,F0543,No visible LSD signs,Veterinary review,No visible LSD signs
+V1181,Healthy,F0544,Veterinary review,No visible LSD signs,No visible LSD signs
+V1183,Healthy,F0545,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1188,LSD,F0546,Suspected LSD,Suspected LSD,Suspected LSD
+V1189,Healthy,F0547,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1191,Healthy,F0548,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1196,Healthy,F0550,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1199,Healthy,F0551,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1200,Healthy,F0552,Veterinary review,Veterinary review,Veterinary review
+V1201,LSD,F0553,Veterinary review,Veterinary review,Veterinary review
+V1215,Healthy,F0556,No visible LSD signs,No visible LSD signs,Veterinary review
+V1221,Healthy,F0557,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1224,LSD,F0558,Suspected LSD,Suspected LSD,Suspected LSD
+V1226,Healthy,F0126,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1230,LSD,F0559,Suspected LSD,Suspected LSD,Suspected LSD
+V1233,Healthy,F0560,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1238,Healthy,F0561,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1241,LSD,F0562,Suspected LSD,Suspected LSD,Suspected LSD
+V1242,Healthy,F0563,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1243,LSD,F0564,Suspected LSD,Suspected LSD,Suspected LSD
+V1244,Healthy,F0565,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1245,Healthy,F0566,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1246,Healthy,F0567,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1248,Healthy,F0568,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1250,Healthy,F0569,No visible LSD signs,Veterinary review,Veterinary review
+V1251,Healthy,F0570,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1256,Healthy,F0571,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1262,Healthy,F0572,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1268,Healthy,F0574,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1269,LSD,F0575,Suspected LSD,Suspected LSD,Suspected LSD
+V1270,Healthy,F0576,No visible LSD signs,Veterinary review,No visible LSD signs
+V1271,Healthy,F0577,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1275,LSD,F0578,Veterinary review,Veterinary review,Veterinary review
+V1276,LSD,F0579,Suspected LSD,Suspected LSD,Suspected LSD
+V1279,LSD,F0580,Veterinary review,Veterinary review,Veterinary review
+V1281,Healthy,F0581,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1282,Healthy,F0582,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1283,Healthy,F0583,Veterinary review,No visible LSD signs,Veterinary review
+V1284,Healthy,F0584,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1285,LSD,F0585,Suspected LSD,Suspected LSD,Suspected LSD
+V1286,Healthy,F0586,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1287,Healthy,F0587,Veterinary review,No visible LSD signs,No visible LSD signs
+V1288,Healthy,F0588,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1289,Healthy,F0589,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1299,Healthy,F0591,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1304,Healthy,F0592,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1307,Healthy,F0593,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1311,Healthy,F0594,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1313,Healthy,F0596,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1318,Healthy,F0598,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1319,Healthy,F0599,No visible LSD signs,No visible LSD signs,Veterinary review
+V1320,Healthy,F0600,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1321,LSD,F0601,Suspected LSD,Suspected LSD,Suspected LSD
+V1322,LSD,F0558,Suspected LSD,Suspected LSD,Suspected LSD
+V1326,Healthy,F0603,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1329,LSD,F0604,Suspected LSD,Suspected LSD,Suspected LSD
+V1333,Healthy,F0605,Veterinary review,Veterinary review,Veterinary review
+V1336,Healthy,F0606,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1337,LSD,F0607,Suspected LSD,Suspected LSD,Suspected LSD
+V1347,Healthy,F0608,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1348,Healthy,F0609,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1352,Healthy,F0611,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1356,LSD,F0613,Veterinary review,Suspected LSD,Suspected LSD
+V1357,LSD,F0614,Veterinary review,Veterinary review,No visible LSD signs
+V1359,Healthy,F0615,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1360,Healthy,F0616,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1361,LSD,F0617,Veterinary review,Suspected LSD,Veterinary review
+V1366,LSD,F0618,Suspected LSD,Suspected LSD,Suspected LSD
+V1368,Healthy,F0619,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1374,Healthy,F0620,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1377,Healthy,F0621,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1378,LSD,F0622,Suspected LSD,Suspected LSD,Suspected LSD
+V1382,Healthy,F0626,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1385,Healthy,F0628,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1389,Healthy,F0630,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1393,Healthy,F0631,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1394,Healthy,F0632,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1397,Healthy,F0633,Veterinary review,No visible LSD signs,Veterinary review
+V1401,LSD,F0635,Suspected LSD,Suspected LSD,Suspected LSD
+V1402,LSD,F0636,Suspected LSD,Suspected LSD,Suspected LSD
+V1403,LSD,F0637,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1404,Healthy,F0638,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1410,Healthy,F0639,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1413,Healthy,F0640,No visible LSD signs,Veterinary review,No visible LSD signs
+V1418,Healthy,F0643,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1419,Healthy,F0644,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1420,LSD,F0645,Suspected LSD,Veterinary review,Suspected LSD
+V1422,Healthy,F0646,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1423,Healthy,F0647,Veterinary review,Veterinary review,Veterinary review
+V1430,LSD,F0651,Suspected LSD,Suspected LSD,Suspected LSD
+V1433,Healthy,F0652,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1436,Healthy,F0653,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1438,Healthy,F0654,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1439,Healthy,F0655,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1441,LSD,F0656,Suspected LSD,Suspected LSD,Suspected LSD
+V1447,Healthy,F0657,Veterinary review,No visible LSD signs,Suspected LSD
+V1449,Healthy,F0659,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1451,Healthy,F0660,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1453,LSD,F0661,Veterinary review,Veterinary review,Veterinary review
+V1454,Healthy,F0662,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1459,Healthy,F0663,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1460,LSD,F0664,No visible LSD signs,Suspected LSD,No visible LSD signs
+V1465,LSD,F0665,Veterinary review,Veterinary review,Veterinary review
+V1466,Healthy,F0666,No visible LSD signs,Veterinary review,Veterinary review
+V1472,Healthy,F0669,Veterinary review,Veterinary review,Veterinary review
+V1473,Healthy,F0670,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1482,Healthy,F0671,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1483,LSD,F0672,Veterinary review,Veterinary review,Veterinary review
+V1486,Healthy,F0673,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1488,Healthy,F0674,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1489,LSD,F0675,Veterinary review,Veterinary review,Veterinary review
+V1490,Healthy,F0676,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1492,Healthy,F0677,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1493,LSD,F0678,Suspected LSD,Veterinary review,Suspected LSD
+V1497,LSD,F0679,Veterinary review,Veterinary review,Veterinary review
+V1498,LSD,F0680,Suspected LSD,Suspected LSD,Suspected LSD
+V1499,Healthy,F0681,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1500,Healthy,F0682,No visible LSD signs,Veterinary review,Veterinary review
+V1503,Healthy,F0589,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1506,Healthy,F0685,Veterinary review,Suspected LSD,Veterinary review
+V1509,LSD,F0686,Suspected LSD,Suspected LSD,Veterinary review
+V1512,Healthy,F0687,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1514,Healthy,F0689,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1515,Healthy,F0690,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1518,Healthy,F0691,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1519,LSD,F0540,Suspected LSD,Suspected LSD,Suspected LSD
+V1521,LSD,F0692,Veterinary review,Veterinary review,Veterinary review
+V1522,Healthy,F0062,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1524,LSD,F0694,Suspected LSD,Suspected LSD,Suspected LSD
+V1525,LSD,F0695,No visible LSD signs,Veterinary review,Veterinary review
+V1527,Healthy,F0696,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1528,Healthy,F0697,Veterinary review,Veterinary review,Veterinary review
+V1529,Healthy,F0698,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1532,LSD,F0699,Veterinary review,Veterinary review,Veterinary review
+V1534,Healthy,F0700,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1540,Healthy,F0701,No visible LSD signs,Veterinary review,Veterinary review
+V1541,Healthy,F0702,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1543,Healthy,F0703,Veterinary review,Suspected LSD,Veterinary review
+V1545,Healthy,F0704,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1547,Healthy,F0705,Suspected LSD,Suspected LSD,Suspected LSD
+V1548,Healthy,F0706,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1556,LSD,F0708,No visible LSD signs,No visible LSD signs,Veterinary review
+V1558,Healthy,F0710,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1559,Healthy,F0711,Veterinary review,No visible LSD signs,Veterinary review
+V1560,Healthy,F0712,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1562,Healthy,F0713,Veterinary review,Veterinary review,Veterinary review
+V1563,LSD,F0714,Suspected LSD,Veterinary review,Suspected LSD
+V1565,Healthy,F0715,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1569,Healthy,F0716,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1572,Healthy,F0717,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1574,Healthy,F0718,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1579,LSD,F0720,Veterinary review,Suspected LSD,Veterinary review
+V1580,Healthy,F0721,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1586,Healthy,F0723,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1592,LSD,F0725,Suspected LSD,Suspected LSD,Suspected LSD
+V1602,Healthy,F0728,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1606,Healthy,F0730,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1607,Healthy,F0731,Veterinary review,No visible LSD signs,No visible LSD signs
+V1610,LSD,F0733,Suspected LSD,Suspected LSD,Suspected LSD
+V1613,Healthy,F0734,Veterinary review,Veterinary review,Veterinary review
+V1615,LSD,F0725,No visible LSD signs,Veterinary review,Veterinary review
+V1616,Healthy,F0736,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1617,Healthy,F0737,No visible LSD signs,No visible LSD signs,Veterinary review
+V1618,Healthy,F0203,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1622,LSD,F0739,Suspected LSD,Veterinary review,Suspected LSD
+V1624,Healthy,F0740,No visible LSD signs,Veterinary review,Veterinary review
+V1629,Healthy,F0275,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1630,Healthy,F0743,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1632,Healthy,F0744,Veterinary review,Veterinary review,Veterinary review
+V1633,Healthy,F0745,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1634,Healthy,F0746,Suspected LSD,No visible LSD signs,Veterinary review
+V1635,Healthy,F0747,No visible LSD signs,Veterinary review,Veterinary review
+V1636,Healthy,F0748,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1637,Healthy,F0749,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1638,Healthy,F0750,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1649,Healthy,F0751,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1650,Healthy,F0752,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1651,Healthy,F0753,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1652,LSD,F0754,Veterinary review,Veterinary review,Veterinary review
+V1653,Healthy,F0755,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1654,LSD,F0756,Veterinary review,Veterinary review,Veterinary review
+V1656,LSD,F0757,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1658,Healthy,F0758,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1664,Healthy,F0261,Veterinary review,No visible LSD signs,No visible LSD signs
+V1665,Healthy,F0761,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1667,Healthy,F1011,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1669,Healthy,F0764,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1672,LSD,F0765,Suspected LSD,Suspected LSD,Suspected LSD
+V1675,Healthy,F0766,Veterinary review,Veterinary review,Veterinary review
+V1677,Healthy,F0767,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1680,Healthy,F0768,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1683,Healthy,F0769,Veterinary review,Veterinary review,Veterinary review
+V1686,Healthy,F0770,Veterinary review,Veterinary review,Veterinary review
+V1687,LSD,F0771,Suspected LSD,Suspected LSD,Suspected LSD
+V1688,LSD,F0772,Suspected LSD,Suspected LSD,Suspected LSD
+V1689,Healthy,F0773,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1692,Healthy,F0774,No visible LSD signs,Veterinary review,Veterinary review
+V1694,LSD,F0775,Veterinary review,Veterinary review,Suspected LSD
+V1698,Healthy,F0778,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1700,Healthy,F0423,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1701,Healthy,F0781,Veterinary review,Veterinary review,Veterinary review
+V1702,Healthy,F0782,Suspected LSD,No visible LSD signs,Veterinary review
+V1703,Healthy,F0783,Veterinary review,Veterinary review,Veterinary review
+V1704,Healthy,F0784,No visible LSD signs,Veterinary review,Veterinary review
+V1705,Healthy,F0785,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1709,LSD,F0786,Suspected LSD,Suspected LSD,Suspected LSD
+V1710,Healthy,F0787,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1711,Healthy,F0788,Veterinary review,Veterinary review,Veterinary review
+V1717,Healthy,F0791,No visible LSD signs,Veterinary review,Veterinary review
+V1733,Healthy,F0795,Suspected LSD,Suspected LSD,Suspected LSD
+V1734,Healthy,F0796,Veterinary review,Veterinary review,Veterinary review
+V1736,LSD,F0006,Veterinary review,Veterinary review,Suspected LSD
+V1740,Healthy,F0798,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1744,LSD,F0799,Veterinary review,Veterinary review,Suspected LSD
+V1745,Healthy,F0800,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1748,Healthy,F0802,No visible LSD signs,Veterinary review,No visible LSD signs
+V1749,Healthy,F0803,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1752,Healthy,F0804,No visible LSD signs,Veterinary review,No visible LSD signs
+V1754,LSD,F0805,Suspected LSD,Suspected LSD,Suspected LSD
+V1755,Healthy,F0806,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1759,Healthy,F0807,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1762,LSD,F0808,Veterinary review,Veterinary review,Veterinary review
+V1765,Healthy,F0809,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1767,Healthy,F0810,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1768,Healthy,F0811,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1770,Healthy,F0812,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1773,LSD,F0813,Suspected LSD,Suspected LSD,Suspected LSD
+V1774,LSD,F0814,Suspected LSD,Suspected LSD,Suspected LSD
+V1776,Healthy,F0815,Veterinary review,Veterinary review,Veterinary review
+V1777,Healthy,F0816,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1779,Healthy,F0817,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1784,Healthy,F0818,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1790,Healthy,F0820,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1791,LSD,F0821,Suspected LSD,Veterinary review,Suspected LSD
+V1793,Healthy,F0822,No visible LSD signs,Veterinary review,Veterinary review
+V1797,Healthy,F0824,No visible LSD signs,Veterinary review,No visible LSD signs
+V1798,Healthy,F0825,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1801,Healthy,F0826,Veterinary review,Veterinary review,Veterinary review
+V1802,Healthy,F0827,Veterinary review,Veterinary review,Veterinary review
+V1805,Healthy,F0828,Veterinary review,Veterinary review,Veterinary review
+V1806,LSD,F0829,Veterinary review,Suspected LSD,Suspected LSD
+V1807,Healthy,F0830,No visible LSD signs,No visible LSD signs,Veterinary review
+V1808,Healthy,F0831,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1812,Healthy,F0832,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1814,Healthy,F0833,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1816,Healthy,F0834,Veterinary review,Veterinary review,Veterinary review
+V1819,LSD,F0835,Suspected LSD,Suspected LSD,Suspected LSD
+V1822,Healthy,F0836,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1826,Healthy,F0363,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1830,Healthy,F0838,Suspected LSD,No visible LSD signs,No visible LSD signs
+V1833,Healthy,F0841,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1834,Healthy,F0842,Veterinary review,Veterinary review,Veterinary review
+V1835,Healthy,F0843,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1838,Healthy,F0844,Veterinary review,Veterinary review,Veterinary review
+V1839,LSD,F0845,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1843,Healthy,F0847,Veterinary review,Veterinary review,Veterinary review
+V1845,Healthy,F0848,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1846,LSD,F0849,Veterinary review,Veterinary review,Veterinary review
+V1847,LSD,F0850,Suspected LSD,Suspected LSD,Suspected LSD
+V1863,Healthy,F0851,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1865,LSD,F0852,Suspected LSD,Veterinary review,Suspected LSD
+V1870,Healthy,F0854,No visible LSD signs,No visible LSD signs,Veterinary review
+V1875,Healthy,F0855,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1878,Healthy,F0857,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1880,Healthy,F0858,Veterinary review,Veterinary review,Veterinary review
+V1881,Healthy,F0859,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1882,LSD,F0860,Veterinary review,Veterinary review,Suspected LSD
+V1887,Healthy,F0861,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1888,Healthy,F0862,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1891,Healthy,F0864,No visible LSD signs,No visible LSD signs,Veterinary review
+V1893,LSD,F0865,Suspected LSD,Veterinary review,Suspected LSD
+V1894,LSD,F0866,Suspected LSD,Veterinary review,Suspected LSD
+V1896,LSD,F0514,Suspected LSD,Suspected LSD,Suspected LSD
+V1899,LSD,F0869,Veterinary review,Veterinary review,Veterinary review
+V1903,Healthy,F0870,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1904,LSD,F0871,Suspected LSD,Suspected LSD,Suspected LSD
+V1905,Healthy,F0872,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1907,LSD,F0873,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1909,LSD,F0874,Suspected LSD,Suspected LSD,Suspected LSD
+V1922,Healthy,F0876,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1924,Healthy,F0877,No visible LSD signs,No visible LSD signs,Veterinary review
+V1926,LSD,F0878,Suspected LSD,Suspected LSD,Suspected LSD
+V1927,Healthy,F0879,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1931,Healthy,F0880,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1932,Healthy,F0881,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1933,Healthy,F0882,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1934,Healthy,F0883,Veterinary review,Veterinary review,Veterinary review
+V1935,Healthy,F0884,Veterinary review,Veterinary review,Veterinary review
+V1937,LSD,F0885,Veterinary review,Veterinary review,Veterinary review
+V1938,LSD,F0886,No visible LSD signs,Veterinary review,No visible LSD signs
+V1939,Healthy,F0887,No visible LSD signs,Veterinary review,Veterinary review
+V1940,LSD,F0888,Veterinary review,Veterinary review,Veterinary review
+V1942,Healthy,F0890,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1945,Healthy,F0892,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1947,Healthy,F0893,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1949,Healthy,F0894,Suspected LSD,No visible LSD signs,No visible LSD signs
+V1951,Healthy,F0895,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1957,Healthy,F0896,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1959,Healthy,F0897,No visible LSD signs,No visible LSD signs,Veterinary review
+V1960,Healthy,F0898,Veterinary review,Veterinary review,Veterinary review
+V1961,Healthy,F0899,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1965,Healthy,F0900,No visible LSD signs,No visible LSD signs,No visible LSD signs
+V1968,Healthy,F0901,Veterinary review,Veterinary review,No visible LSD signs
+V1975,LSD,F0904,Suspected LSD,Suspected LSD,Suspected LSD
+V1976,Healthy,F0905,No visible LSD signs,Veterinary review,Veterinary review
+V1978,LSD,F0906,No visible LSD signs,Veterinary review,Veterinary review
+V1979,Healthy,F0907,Suspected LSD,Veterinary review,Veterinary review
+V1980,Healthy,F0908,No visible LSD signs,No visible LSD signs,No visible LSD signs
